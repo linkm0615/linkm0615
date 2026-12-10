@@ -1,0 +1,110 @@
+<style>
+.stage{width:1080px;height:1920px}
+.title{left:0;right:0;top:150px;text-align:center;font-weight:900;font-size:76px;line-height:1.22}
+.title .l2{color:var(--blue)}
+.badge{right:70px;top:440px;font-size:24px;color:var(--mute);font-weight:600}
+.cap{left:60px;right:60px;top:1500px;text-align:center}
+.cap span{display:inline-block;background:var(--ink);color:#fff;font-weight:800;font-size:54px;padding:18px 34px;border-radius:18px}
+.cap b{color:var(--hl)}
+.lbl{font-size:30px;font-weight:800;color:#fff;border-radius:10px;padding:6px 18px;display:inline-block;margin-bottom:18px}
+.memo{left:70px;right:70px;top:490px;height:440px;padding:44px 52px;background:#FFF9DB;border:2px solid #EFE3A8}
+.memo .t{font-size:52px;line-height:1.55;font-weight:600}
+.res{left:70px;right:70px;top:960px;height:500px;padding:40px 52px}
+.res h4{font-size:52px;margin-bottom:12px}
+.res p{font-size:42px;line-height:1.55;color:#333}
+.ph{display:inline-block;width:200px;height:120px;border-radius:14px;background:#E9E7E1;margin:14px 12px 0 0;font-size:26px;color:var(--mute);text-align:center;line-height:120px}
+.steps{left:70px;right:70px;top:560px}
+.step{display:flex;align-items:center;gap:30px;padding:40px 46px;margin-bottom:28px;font-size:54px;font-weight:800}
+.step .n{width:84px;height:84px;border-radius:50%;background:var(--blue);color:#fff;text-align:center;line-height:84px;font-size:46px;flex:none}
+.step .s{font-size:34px;font-weight:600;color:var(--mute);margin-top:6px}
+.tbl{left:70px;right:70px;top:520px;padding:52px 50px}
+.tbl table{width:100%;border-collapse:collapse;font-size:50px}
+.tbl th{text-align:left;font-size:36px;color:var(--mute);padding:10px 8px;border-bottom:3px solid var(--ink)}
+.tbl td{padding:36px 8px;border-bottom:2px solid var(--line);font-weight:600}
+.tbl tr.pick td{background:#EEF2FF;font-weight:800}
+.ed{left:70px;right:70px;top:500px;height:960px;padding:0;overflow:hidden}
+.ed .bar{height:90px;border-bottom:2px solid var(--line);display:flex;align-items:center;padding:0 40px;gap:24px;font-size:30px;color:var(--mute);font-weight:700}
+.ed .body{padding:44px 52px}
+.ed h3{font-size:64px;line-height:1.3;margin-bottom:26px;min-height:75px}
+.ed p{font-size:48px;line-height:1.6;color:#333;margin-bottom:22px}
+.caret::after{content:'▍';color:var(--blue)}
+.pub{left:0;right:0;top:640px;text-align:center}
+.btn{display:inline-block;background:var(--green);color:#fff;font-size:110px;font-weight:900;border-radius:36px;padding:56px 160px;box-shadow:0 14px 40px rgba(18,161,80,.35)}
+.save{display:inline-block;background:#fff;border:3px solid var(--line);color:var(--ink);font-size:58px;font-weight:800;border-radius:24px;padding:30px 60px}
+.cta{left:70px;right:70px;top:520px;text-align:center}
+</style>
+<div class="stage">
+  <div class="abs title" data-in="0" data-dur="0.01">메모 한 줄 줬더니<br><span class="l2">임시저장까지 끝났다</span></div>
+  <div class="abs badge" data-in="0" data-dur="0.01" data-out="18.2">예시 화면</div>
+
+  <!-- S1 원본/결과 2분할 -->
+  <div class="abs card memo" data-in="0" data-out="3.4" data-anim="left">
+    <div class="lbl" style="background:var(--ink)">원본 · 폰 메모</div>
+    <div class="t">레몬청 만들기<br>레몬 3개, 설탕 같은 양<br>유리병은 끓는 물 소독</div>
+  </div>
+  <div class="abs card res" data-in="0.5" data-out="3.4" data-anim="right">
+    <div class="lbl" style="background:var(--blue)">결과 · 임시저장된 초안</div>
+    <h4>레몬 3개로 만드는 레몬청</h4>
+    <p>재료는 레몬 3개와 같은 양의 설탕이면 충분해요. 유리병은 먼저 끓는 물로 소독해 두세요…</p>
+    <span class="ph">사진 1</span><span class="ph">사진 2</span><span class="ph">사진 3</span>
+  </div>
+
+  <!-- S2 4단계 -->
+  <div class="abs steps" data-in="3.4" data-out="7.2">
+    <div class="card step" data-in="3.5" data-anim="up"><div class="n">1</div><div>클로드 준비<div class="s">작업 폴더 열기</div></div></div>
+    <div class="card step" data-in="4.2" data-anim="up"><div class="n">2</div><div>키워드 확인<div class="s">쓰고 싶은 주제 말하기</div></div></div>
+    <div class="card step" data-in="4.9" data-anim="up"><div class="n">3</div><div>키워드 분석<div class="s">검색량 보고 고르기</div></div></div>
+    <div class="card step" data-in="5.6" data-anim="up"><div class="n">4</div><div>작성 · 임시저장<div class="s">글쓰기 화면에 입력</div></div></div>
+  </div>
+
+  <!-- S3 키워드 분석 -->
+  <div class="abs card tbl" data-in="7.2" data-out="10.6" data-anim="up">
+    <div class="lbl" style="background:var(--ink)">키워드 분석 · 예시 수치</div>
+    <table>
+      <tr><th>키워드</th><th>월 검색량</th><th>경쟁</th></tr>
+      <tr data-in="7.5" data-anim="left"><td>레몬청 만들기</td><td>12,400</td><td class="red">높음</td></tr>
+      <tr class="pick" data-in="7.8" data-anim="left"><td>레몬청 설탕 비율</td><td>3,100</td><td class="green">낮음 ✓</td></tr>
+      <tr data-in="8.1" data-anim="left"><td>레몬청 보관</td><td>1,900</td><td>보통</td></tr>
+      <tr data-in="8.4" data-anim="left"><td>레몬청 효능</td><td>8,800</td><td class="red">높음</td></tr>
+    </table>
+    <div style="font-size:44px;font-weight:800;margin-top:40px" data-in="9.0" class="blue">→ 검색은 있고 경쟁은 낮은 키워드로</div>
+  </div>
+
+  <!-- S4 글쓰기 화면 -->
+  <div class="abs card ed" data-in="10.6" data-out="15.0" data-anim="up">
+    <div class="bar"><span>블로그 글쓰기 화면</span><span style="margin-left:auto" class="blue" data-in="14.2">● 임시저장됨</span></div>
+    <div class="body">
+      <h3 data-in="10.9" data-type="16">레몬청 설탕 비율, 1:1이면 충분해요</h3>
+      <p data-in="12.0" data-anim="up">레몬 3개와 같은 양의 설탕이면 한 병이 나와요.</p>
+      <p data-in="12.5" data-anim="up">유리병은 먼저 끓는 물로 소독해 두세요.</p>
+      <div data-in="13.0" data-anim="up"><span class="ph" style="width:400px;height:300px;line-height:300px">사진 1</span><span class="ph" style="width:400px;height:300px;line-height:300px">사진 2</span></div>
+    </div>
+  </div>
+
+  <!-- S5 발행은 직접 -->
+  <div class="abs pub" data-in="15.0" data-out="18.2" data-anim="pop">
+    <div class="save" style="margin-bottom:50px">✓ 임시저장까지 클로드가</div><br>
+    <div class="btn" data-in="15.8" data-anim="pop">발행</div>
+    <div style="font-size:68px;font-weight:900;margin-top:70px" data-in="16.2">발행 버튼은 <span class="hl">내가 직접</span></div>
+  </div>
+
+  <!-- S6 CTA -->
+  <div class="abs cta" data-in="18.2" data-anim="up">
+    <div style="font-size:84px;font-weight:900;line-height:1.3">키워드 분석부터<br><span class="hl">임시저장까지</span></div>
+    <div class="card" style="margin-top:50px;padding:40px 44px;font-size:46px;font-weight:700;line-height:1.8;text-align:left">
+      📘 전자책 31쪽 · 네 단계를 화면과 함께<br>📁 작업 폴더 · 글 종류별 글쓰기 지침
+    </div>
+    <div style="font-size:44px;font-weight:800;margin-top:44px">미리보기 <span class="blue">linkm0615.com/blog</span></div>
+    <div style="font-size:34px;font-weight:600;margin-top:30px" class="mute">방문자 수·검색 순위·수익은 보장하지 않아요</div>
+  </div>
+
+  <div class="abs cap" data-in="0.05" data-out="1.8" data-dur="0.15"><span>위는 폰 메모, 아래는 블로그 초안</span></div>
+  <div class="abs cap" data-in="1.8" data-out="3.4" data-dur="0.15"><span>그 사이에 <b>제가 한 건 대답뿐</b></span></div>
+  <div class="abs cap" data-in="3.4" data-out="5.3" data-dur="0.15"><span>클로드가 묻는 말에 답만 하면</span></div>
+  <div class="abs cap" data-in="5.3" data-out="7.2" data-dur="0.15"><span>네 단계를 순서대로 진행해요</span></div>
+  <div class="abs cap" data-in="7.2" data-out="10.6" data-dur="0.15"><span>키워드는 <b>검색량 보고</b> 고르고</span></div>
+  <div class="abs cap" data-in="10.6" data-out="12.8" data-dur="0.15"><span>제목·본문·사진 자리까지</span></div>
+  <div class="abs cap" data-in="12.8" data-out="15.0" data-dur="0.15"><span>글쓰기 화면에 <b>직접 입력</b>해요</span></div>
+  <div class="abs cap" data-in="15.0" data-out="18.2" data-dur="0.15"><span>발행 버튼만 <b>내가 눌러요</b></span></div>
+  <div class="abs cap" data-in="18.2" data-dur="0.15"><span>책 구성은 <b>미리보기</b>로 먼저</span></div>
+</div>

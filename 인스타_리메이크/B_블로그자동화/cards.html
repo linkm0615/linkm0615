@@ -1,0 +1,94 @@
+<style>
+.page{position:relative;width:1080px;height:1350px;padding:96px 90px;background:var(--paper);overflow:hidden}
+.page.dark{background:var(--ink);color:#fff}
+.hd{position:absolute;left:90px;top:56px;font-size:28px;font-weight:700;color:var(--mute)}
+.pn{position:absolute;right:90px;bottom:56px;font-size:28px;font-weight:700;color:var(--mute)}
+.ex{position:absolute;right:90px;top:56px;font-size:26px;color:var(--mute);font-weight:600}
+.k{font-size:40px;font-weight:800;color:var(--blue);margin-top:60px}
+h1{font-size:100px;font-weight:900;line-height:1.22;margin-top:24px}
+h2{font-size:72px;font-weight:900;line-height:1.28;margin-top:20px}
+.sub{font-size:42px;font-weight:600;line-height:1.55;margin-top:36px;color:#444}
+.dark .sub{color:#CFCFCF}
+.box{padding:44px 50px;font-size:42px;line-height:1.6;margin-top:40px}
+.lbl{font-size:30px;font-weight:800;color:#fff;border-radius:10px;padding:6px 18px;display:inline-block;margin-bottom:16px}
+.pain{display:flex;gap:26px;padding:40px 44px;margin-top:28px;font-size:42px;font-weight:700;line-height:1.5}
+.pain .x{color:var(--red);font-weight:900;flex:none}
+.step{display:flex;align-items:center;gap:30px;padding:36px 44px;margin-top:26px;font-size:52px;font-weight:900}
+.step .n{width:80px;height:80px;border-radius:50%;background:var(--blue);color:#fff;text-align:center;line-height:80px;font-size:44px;flex:none}
+.step .s{font-size:34px;font-weight:600;color:var(--mute);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:46px}
+th{text-align:left;font-size:32px;color:var(--mute);padding:10px 6px;border-bottom:3px solid var(--ink)}
+td{padding:30px 6px;border-bottom:2px solid var(--line);font-weight:600}
+tr.pick td{background:#EEF2FF;font-weight:800}
+.ph{display:inline-block;width:370px;height:200px;border-radius:14px;background:#E9E7E1;margin:16px 14px 0 0;font-size:28px;color:var(--mute);text-align:center;line-height:200px}
+.btn{display:inline-block;background:var(--green);color:#fff;font-size:64px;font-weight:900;border-radius:24px;padding:28px 90px}
+</style>
+
+<div class="page dark">
+  <div class="hd">@linkm0615 · 클로드 코드 부업 실전</div>
+  <div class="k" style="margin-top:200px;color:var(--hl)">블로그 자동화 실전</div>
+  <h1>메모 한 줄 →<br>블로그<br><span style="color:var(--hl)">임시저장까지</span></h1>
+  <div class="sub">키워드 고르기부터 글쓰기 화면 입력까지.<br>발행 버튼은 <b style="color:#fff">내가 직접</b> 누릅니다.</div>
+  <div class="pn">1 / 6 →</div>
+</div>
+
+<div class="page">
+  <div class="hd">@linkm0615</div>
+  <div class="k">블로그 하다 지치는 순간</div>
+  <h2>글보다 <span class="red">그 앞뒤 일</span>에<br>시간이 더 들어요</h2>
+  <div class="card pain" style="margin-top:56px"><span class="x">✕</span><span>키워드를 고르고도 기준이 없어<br>다시 고민해요</span></div>
+  <div class="card pain"><span class="x">✕</span><span>쓴 글을 글쓰기 화면에 옮기고<br>사진 넣는 일을 매번 손으로 해요</span></div>
+  <div class="card pain"><span class="x">✕</span><span>클로드를 켜 놓고도<br>무엇을 물어볼지 막혀요</span></div>
+  <div class="pn">2 / 6</div>
+</div>
+
+<div class="page">
+  <div class="hd">@linkm0615</div>
+  <div class="k">클로드가 묻는 말에 답만 하면</div>
+  <h2>네 단계를<br><span class="hl">순서대로</span> 진행해요</h2>
+  <div class="card step" style="margin-top:50px"><div class="n">1</div><div>클로드 준비<div class="s">작업 폴더 열기</div></div></div>
+  <div class="card step"><div class="n">2</div><div>키워드 확인<div class="s">쓰고 싶은 주제 말하기</div></div></div>
+  <div class="card step"><div class="n">3</div><div>키워드 분석<div class="s">검색량 보고 고르기</div></div></div>
+  <div class="card step"><div class="n">4</div><div>작성 · 임시저장<div class="s">글쓰기 화면에 입력</div></div></div>
+  <div class="pn">3 / 6</div>
+</div>
+
+<div class="page">
+  <div class="hd">@linkm0615</div><div class="ex">예시 화면 · 예시 수치</div>
+  <div class="k">3단계 · 키워드 분석</div>
+  <h2>검색은 있고<br><span class="hl">경쟁은 낮은</span> 키워드로</h2>
+  <div class="card box" style="margin-top:56px">
+    <table>
+      <tr><th>키워드</th><th>월 검색량</th><th>경쟁</th></tr>
+      <tr><td>레몬청 만들기</td><td>12,400</td><td class="red">높음</td></tr>
+      <tr class="pick"><td>레몬청 설탕 비율</td><td>3,100</td><td class="green">낮음 ✓</td></tr>
+      <tr><td>레몬청 보관</td><td>1,900</td><td>보통</td></tr>
+      <tr><td>레몬청 효능</td><td>8,800</td><td class="red">높음</td></tr>
+    </table>
+  </div>
+  <div class="pn">4 / 6</div>
+</div>
+
+<div class="page">
+  <div class="hd">@linkm0615</div><div class="ex">예시 화면</div>
+  <div class="k">4단계 · 작성 · 임시저장</div>
+  <h2>제목·본문·사진 자리까지<br>글쓰기 화면에 입력</h2>
+  <div class="card box" style="margin-top:46px;font-size:40px">
+    <div class="lbl" style="background:var(--blue)">● 임시저장됨</div>
+    <div style="font-size:52px;font-weight:900;line-height:1.3">레몬청 설탕 비율, 1:1이면 충분해요</div>
+    <div style="margin-top:14px;color:#444">레몬 3개와 같은 양의 설탕이면 한 병이 나와요.</div>
+    <span class="ph">사진 1</span><span class="ph">사진 2</span>
+  </div>
+  <div style="text-align:center;margin-top:40px"><span class="btn">발행</span><div style="font-size:44px;font-weight:900;margin-top:22px">↑ 이 버튼만 <span class="hl">내가 직접</span></div></div>
+  <div class="pn">5 / 6</div>
+</div>
+
+<div class="page dark">
+  <div class="hd">@linkm0615</div>
+  <div class="k" style="margin-top:150px;color:var(--hl)">키워드 분석부터 임시저장까지</div>
+  <h2 style="font-size:78px">들어 있는 것</h2>
+  <div class="sub" style="color:#fff;font-size:46px;line-height:1.7;margin-top:40px">📘 전자책 PDF 31쪽<br><span style="font-size:36px;color:#CFCFCF">클로드 준비 → 키워드 확인 → 분석 → 작성, 화면과 함께</span><br>📁 작업 폴더<br><span style="font-size:36px;color:#CFCFCF">안내 파일 · 글 종류별 글쓰기 지침 · 점검용 예시 글</span></div>
+  <div style="font-size:48px;font-weight:900;margin-top:60px">미리보기 <span style="color:var(--hl)">linkm0615.com/blog</span></div>
+  <div class="sub" style="font-size:30px;margin-top:40px">윈도우 PC · 클로드 데스크톱 앱(Pro 이상) 필요<br>방문자 수·검색 순위·수익은 보장하지 않아요</div>
+  <div class="pn">6 / 6</div>
+</div>

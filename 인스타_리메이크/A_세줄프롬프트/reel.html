@@ -1,0 +1,91 @@
+<style>
+.stage{width:1080px;height:1920px}
+.title{left:0;right:0;top:150px;text-align:center;font-weight:900;font-size:76px;line-height:1.22}
+.title .l2{color:var(--blue)}
+.badge{right:70px;top:440px;font-size:24px;color:var(--mute);font-weight:600}
+.cap{left:60px;right:60px;top:1500px;text-align:center}
+.cap span{display:inline-block;background:var(--ink);color:#fff;font-weight:800;font-size:54px;padding:18px 34px;border-radius:18px}
+.cap b{color:var(--hl)}
+.scene{left:70px;right:70px;top:500px;height:960px}
+.chat{padding:56px 56px;font-size:50px;line-height:1.6}
+.chat .who{font-size:34px;font-weight:700;color:var(--mute);margin-bottom:14px}
+.stampx{right:20px;top:700px;font-size:72px;font-weight:900;color:var(--red);border:8px solid var(--red);border-radius:18px;padding:8px 26px;background:rgba(255,255,255,.9)}
+.doc{padding:56px 56px;font-size:48px;line-height:1.65}
+.doc h4{font-size:58px;margin-bottom:16px}
+.bad{background:#FDE7E8;color:var(--red);font-weight:800;padding:0 10px;border-radius:6px}
+.good{background:#E3F6EA;color:var(--green);font-weight:800;padding:0 8px;border-radius:6px}
+.big{left:0;right:0;top:760px;text-align:center;font-size:110px;font-weight:900;line-height:1.25}
+.line{padding:44px 50px;margin-bottom:36px}
+.line .k{font-size:50px;font-weight:900;color:var(--blue);margin-bottom:10px}
+.line .v{font-size:46px;font-weight:600;line-height:1.5;min-height:138px}
+.caret::after{content:'▍';color:var(--blue)}
+.half{left:70px;right:70px;height:450px;padding:44px 52px;font-size:48px;line-height:1.55}
+.half .lab{font-size:44px;font-weight:800;margin-bottom:10px}
+.cta{left:0;right:0;top:560px;text-align:center}
+</style>
+<div class="stage">
+  <div class="abs title" data-in="0" data-dur="0.01">클로드 코드 쓰는 사람<br><span class="l2">제일 흔한 실수</span></div>
+  <div class="abs badge" data-in="0" data-dur="0.01" data-out="17.4">예시 화면</div>
+
+  <!-- S1: 너무 자세한 지시 -->
+  <div class="abs scene" data-in="0" data-out="3.2" data-anim="up">
+    <div class="card chat">
+      <div class="who">내가 보낸 지시</div>
+      <div data-in="0.2" data-anim="left">1. 메모를 읽어 줘</div>
+      <div data-in="0.5" data-anim="left">2. 제목을 지어 줘</div>
+      <div data-in="0.8" data-anim="left">3. 소제목 세 개를 만들어 줘</div>
+      <div data-in="1.1" data-anim="left">4. 소제목마다 다섯 줄씩 써 줘</div>
+      <div data-in="1.4" data-anim="left">5. 운영시간이랑 요금도 넣어 줘</div>
+      <div data-in="1.7" data-anim="left">6. 마지막에 마무리 인사…</div>
+    </div>
+    <div class="abs stampx" data-in="2.3" data-anim="stamp" data-dur="0.25">너무 자세함</div>
+  </div>
+  <!-- S2: 지어낸 결과 -->
+  <div class="abs scene" data-in="3.2" data-out="6.2" data-anim="up">
+    <div class="card doc">
+      <div class="tag" style="margin-bottom:22px">결과</div>
+      <h4>토요일 레몬청 원데이 클래스</h4>
+      레몬 3개와 같은 양의 설탕으로 만드는 레몬청 클래스예요.<br>
+      운영시간은 <span class="bad" data-in="4.6" data-anim="pop">오전 10시~오후 9시</span><br>
+      수강료는 <span class="bad" data-in="5.0" data-anim="pop">35,000원</span>이에요.
+      <div class="red" style="font-size:42px;font-weight:800;margin-top:22px" data-in="5.3">⚠ 메모에 없던 내용</div>
+    </div>
+  </div>
+  <!-- S3 -->
+  <div class="abs big" data-in="6.2" data-out="7.4" data-anim="pop">한 단계 위에서<br><span class="hl">딱 세 줄만</span></div>
+  <!-- S4: 세 줄 -->
+  <div class="abs scene" data-in="7.4" data-out="13.2" data-anim="fade">
+    <div class="card line" data-in="7.5" data-anim="up"><div class="k">1 &nbsp;할 일</div><div class="v" data-in="7.7" data-type="22">내 메모를 제목과 본문이 있는 블로그 초안으로 정리해 줘.</div></div>
+    <div class="card line" data-in="9.4" data-anim="up"><div class="k">2 &nbsp;지킬 조건</div><div class="v" data-in="9.6" data-type="24">메모에 있는 내용만 써 줘. 운영시간과 요금은 확인 전까지 비워 둬.</div></div>
+    <div class="card line" data-in="11.3" data-anim="up"><div class="k">3 &nbsp;마치는 기준</div><div class="v" data-in="11.5" data-type="26">제목과 본문을 보여 주고, 내가 확인할 항목을 끝에 모아 줘.</div></div>
+  </div>
+  <!-- S5: 비교 -->
+  <div class="abs card half" style="top:500px" data-in="13.2" data-out="17.4" data-anim="left">
+    <div class="lab red">✕ 1, 2, 3 지시</div>
+    운영시간 <span class="bad">오전 10시~오후 9시</span><br>수강료 <span class="bad">35,000원</span><br>
+    <span class="mute" style="font-size:38px">→ 확인 안 된 내용이 그대로 들어감</span>
+  </div>
+  <div class="abs card half" style="top:990px;border-color:var(--green)" data-in="13.7" data-out="17.4" data-anim="right">
+    <div class="lab green">✓ 세 줄 지시</div>
+    운영시간 <span class="good">(확인 필요)</span><br>수강료 <span class="good">(확인 필요)</span><br>
+    <span style="font-size:42px;font-weight:800">확인할 것: 운영시간 · 수강료</span>
+  </div>
+  <!-- S6: CTA -->
+  <div class="abs cta" data-in="17.4" data-anim="pop">
+    <div style="font-size:96px;font-weight:900;line-height:1.35"><span class="blue">1</span> 할 일<br><span class="blue">2</span> 지킬 조건<br><span class="blue">3</span> <span class="hl">마치는 기준</span></div>
+    <div style="font-size:44px;font-weight:700;margin-top:70px">저장해 두고 다음 대화에 그대로</div>
+    <div style="font-size:34px;font-weight:600;margin-top:24px" class="mute">@linkm0615 · 클로드 코드 부업 실전</div>
+  </div>
+
+  <div class="abs cap" data-in="0.05" data-out="1.6" data-dur="0.15"><span>클로드 코드한테 이렇게 시키시죠?</span></div>
+  <div class="abs cap" data-in="1.6" data-out="3.2" data-dur="0.15"><span>1번 하고, 2번 하고, 3번 하고…</span></div>
+  <div class="abs cap" data-in="3.2" data-out="4.7" data-dur="0.15"><span>정해 준 순서만 따라가다가</span></div>
+  <div class="abs cap" data-in="4.7" data-out="6.2" data-dur="0.15"><span>메모에 <b>없는 내용</b>까지 채워요</span></div>
+  <div class="abs cap" data-in="6.2" data-out="7.4" data-dur="0.15"><span>방법은 반대로, 한 단계 위에서</span></div>
+  <div class="abs cap" data-in="7.4" data-out="9.4" data-dur="0.15"><span>첫째, <b>할 일</b></span></div>
+  <div class="abs cap" data-in="9.4" data-out="11.3" data-dur="0.15"><span>둘째, <b>넘으면 안 되는 선</b></span></div>
+  <div class="abs cap" data-in="11.3" data-out="13.2" data-dur="0.15"><span>셋째, <b>언제 끝내면 되는지</b></span></div>
+  <div class="abs cap" data-in="13.2" data-out="15.3" data-dur="0.15"><span>모르는 건 비워 두고</span></div>
+  <div class="abs cap" data-in="15.3" data-out="17.4" data-dur="0.15"><span>확인할 것만 <b>끝에 모아</b> 줘요</span></div>
+  <div class="abs cap" data-in="17.4" data-dur="0.15"><span>저장해 두면 바로 써먹어요</span></div>
+</div>

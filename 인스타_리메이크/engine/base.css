@@ -1,0 +1,18 @@
+@font-face{font-family:P;font-weight:400;src:url(FONTDIR/Pretendard-Regular.otf)}
+@font-face{font-family:P;font-weight:500;src:url(FONTDIR/Pretendard-Medium.otf)}
+@font-face{font-family:P;font-weight:600;src:url(FONTDIR/Pretendard-SemiBold.otf)}
+@font-face{font-family:P;font-weight:700;src:url(FONTDIR/Pretendard-Bold.otf)}
+@font-face{font-family:P;font-weight:800;src:url(FONTDIR/Pretendard-ExtraBold.otf)}
+@font-face{font-family:P;font-weight:900;src:url(FONTDIR/Pretendard-Black.otf)}
+:root{--ink:#121212;--paper:#F7F6F2;--blue:#2F5BFF;--hl:#FFE14D;--red:#E5484D;--green:#12A150;--mute:#8A8A85;--line:#E4E2DC}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper);font-family:P;color:var(--ink);letter-spacing:-0.02em;word-break:keep-all}
+.stage{position:relative;overflow:hidden;background:var(--paper)}
+.abs{position:absolute}
+[data-in]{opacity:0}
+.hl{background:linear-gradient(transparent 55%,var(--hl) 55%);padding:0 6px}
+.blue{color:var(--blue)} .red{color:var(--red)} .green{color:var(--green)} .mute{color:var(--mute)}
+.card{background:#fff;border-radius:28px;box-shadow:0 10px 40px rgba(0,0,0,.08);border:2px solid var(--line)}
+.chip{display:inline-block;border-radius:999px;padding:10px 26px;font-weight:700}
+.tag{font-size:26px;font-weight:700;color:#fff;background:var(--ink);border-radius:10px;padding:6px 16px;display:inline-block}
+.mono{font-family:P;font-weight:500}
