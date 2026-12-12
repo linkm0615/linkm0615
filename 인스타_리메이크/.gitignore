@@ -1,3 +1,4 @@
 __pycache__/
-engine/*.py
+engine/render.py
+engine/preview.py
 *.build.html

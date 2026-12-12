@@ -19,13 +19,19 @@ async function open(src, w, h) {
 (async () => {
   const [mode, src, out, a4, ...rest] = process.argv.slice(2);
   if (mode === 'reel') {
-    const fps = 30, n = Math.round(parseFloat(a4) * fps);
+    // optional: AUDIO=<wav> plays under the video; TIMEMAP=<json {old,new}> stretches scene times to fit it
+    const map = process.env.TIMEMAP ? JSON.parse(fs.readFileSync(process.env.TIMEMAP, 'utf8')) : null;
+    const secs = map ? map.new[map.new.length - 1] : parseFloat(a4);
+    const warp = T => { if (!map) return T; const { old: o, new: w } = map;
+      for (let k = 1; k < w.length; k++) if (T <= w[k] || k === w.length - 1) return o[k - 1] + (T - w[k - 1]) * (o[k] - o[k - 1]) / (w[k] - w[k - 1]); };
+    const fps = 30, n = Math.round(secs * fps);
     const { b, pg, tmp } = await open(src, 1080, 1920);
+    const audio = process.env.AUDIO ? ['-i', process.env.AUDIO, '-af', 'apad', '-ar', '48000', '-ac', '2'] : ['-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo'];
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '' + fps, '-c:v', 'mjpeg', '-i', '-',
-      '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '19',
-      '-preset', 'medium', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+      ...audio, '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '19',
+      '-preset', 'medium', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let i = 0; i < n; i++) {
-      await pg.evaluate(t => render(t), i / fps);
+      await pg.evaluate(t => render(t), warp(i / fps));
       const buf = await pg.screenshot({ type: 'jpeg', quality: 93 });
       if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
     }
