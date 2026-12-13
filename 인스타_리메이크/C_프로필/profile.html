@@ -1,0 +1,68 @@
+<style>
+.page{position:relative;overflow:hidden}
+.pp{width:1080px;height:1080px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.hc{width:1080px;height:1920px;background:var(--ink);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff}
+.hc .dot{width:44px;height:44px;border-radius:50%;background:var(--hl);margin-bottom:56px}
+.hc .w{font-size:210px;font-weight:900;letter-spacing:-0.04em}
+.hc .s{font-size:56px;font-weight:700;color:#9A9A95;margin-top:30px}
+.mock{width:1080px;height:1350px;background:#fff;padding:70px 60px}
+.mock .top{display:flex;align-items:center;gap:60px}
+.mock .av{width:230px;height:230px;border-radius:50%;overflow:hidden;flex:none;border:4px solid var(--line)}
+.mock .av img{width:100%;height:100%}
+.mock .st{display:flex;gap:70px;font-size:34px;text-align:center;color:#333}
+.mock .st b{display:block;font-size:44px;font-weight:800;color:var(--ink)}
+.mock .nm{font-size:38px;font-weight:800;margin-top:40px}
+.mock .bio{font-size:34px;line-height:1.5;margin-top:10px;color:#222;white-space:pre-line}
+.mock .ln{font-size:34px;font-weight:700;color:#1F3FA8;margin-top:8px}
+.mock .hl5{display:flex;gap:44px;margin-top:44px}
+.mock .hl5 div{text-align:center;font-size:28px;color:#333}
+.mock .hl5 img{width:150px;height:150px;border-radius:50%;object-fit:cover;display:block;margin-bottom:12px;border:4px solid var(--line)}
+.mock .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:44px -60px 0}
+.mock .grid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.tagx{position:absolute;right:30px;top:24px;font-size:24px;color:var(--mute);font-weight:600}
+</style>
+
+<!-- 프로필 사진 3안 -->
+<div class="page pp" style="background:var(--ink)">
+  <div style="font-size:500px;font-weight:900;color:#fff;letter-spacing:-0.06em;line-height:1">LM</div>
+  <div style="width:420px;height:46px;background:var(--hl);margin-top:24px;border-radius:8px"></div>
+</div>
+<div class="page pp" style="background:var(--hl)">
+  <div style="font-size:500px;font-weight:900;color:var(--ink);letter-spacing:-0.06em;line-height:1">LM</div>
+  <div style="width:420px;height:46px;background:var(--blue);margin-top:24px;border-radius:8px"></div>
+</div>
+<div class="page pp" style="background:var(--blue)">
+  <div style="font-size:290px;font-weight:900;color:#fff;letter-spacing:-0.05em;line-height:1">링크엠</div>
+  <div style="font-size:84px;font-weight:800;color:var(--hl);margin-top:40px">AI 부업 실전</div>
+</div>
+
+<!-- 하이라이트 커버 5종 -->
+<div class="page hc"><div class="dot"></div><div class="w">사례</div><div class="s">자동화 결과</div></div>
+<div class="page hc"><div class="dot"></div><div class="w">전자책</div><div class="s">구성 미리보기</div></div>
+<div class="page hc"><div class="dot"></div><div class="w">무료팁</div><div class="s">프롬프트</div></div>
+<div class="page hc"><div class="dot"></div><div class="w">FAQ</div><div class="s">준비물·환경</div></div>
+<div class="page hc"><div class="dot"></div><div class="w">문의</div><div class="s">DM 주세요</div></div>
+
+<!-- 적용 후 모습 미리보기 -->
+<div class="page mock">
+  <div class="tagx">적용 미리보기 (A안 기준 · 숫자는 예시)</div>
+  <div class="top">
+    <div class="av"><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/P_01.jpg"></div>
+    <div class="st"><div><b>4</b>게시물</div><div><b>-</b>팔로워</div><div><b>-</b>팔로잉</div></div>
+  </div>
+  <div class="nm">링크엠 | 클로드 코드 부업 자동화</div>
+  <div class="bio">클로드 코드로 부업 시간 줄이는 실전
+✔ 메모 한 줄 → 블로그 임시저장까지
+✔ 바로 쓰는 프롬프트·자동화 순서
+14년차 이커머스 디렉터가 직접 써 봐요
+👇 블로그 자동화 전자책 구성 보기</div>
+  <div class="ln">linkm0615.com/blog</div>
+  <div class="hl5">
+    <div><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/H_01.jpg">사례</div><div><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/H_02.jpg">전자책</div>
+    <div><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/H_03.jpg">무료팁</div><div><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/H_04.jpg">FAQ</div><div><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/H_05.jpg">문의</div>
+  </div>
+  <div class="grid">
+    <img src="file:///home/user/linkm0615/인스타_리메이크/B_블로그자동화/cards/B_01.jpg"><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/coverB.jpg"><img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/../A_세줄프롬프트/cards/A_01.jpg">
+    <img src="file:///home/user/linkm0615/인스타_리메이크/C_프로필/out/coverA.jpg">
+  </div>
+</div>
