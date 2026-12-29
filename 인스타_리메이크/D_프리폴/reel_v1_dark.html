@@ -1,0 +1,250 @@
+<style>
+:root{--bg:#0D1220;--bg2:#161D30;--card:#1C2438;--line:#2C3652;--y:#FFD43B;--g:#2BD46B;--r:#FF4D57;--txt:#F4F6FB;--mut:#8B93A8;--blue:#5B8CFF}
+html,body{background:var(--bg)}
+.stage{width:1080px;height:1920px;background:var(--bg);color:var(--txt)}
+.hd{left:56px;top:60px;font-size:30px;font-weight:700;color:var(--mut)}
+/* cover */
+.band{left:0;right:0;top:1230px;height:690px;background:#05070D}
+.sub{left:0;right:0;top:1300px;text-align:center;font-size:46px;font-weight:700;color:#A3A9B8}
+.ttl{left:0;right:0;top:1390px;text-align:center;font-size:132px;font-weight:900;line-height:1.18;letter-spacing:-0.04em}
+.ttl b{color:var(--y)}
+/* captions */
+.cap{left:50px;right:50px;top:1560px;text-align:center;font-size:58px;font-weight:800;line-height:1.35;color:#fff;
+  text-shadow:0 0 6px #000,0 0 14px #000,0 4px 10px #000}
+.cap b{color:var(--y)}
+.box{background:var(--card);border:2px solid var(--line);border-radius:36px}
+.big{left:0;right:0;text-align:center;font-weight:900}
+/* github */
+.gh{left:90px;right:90px;top:430px;padding:60px 60px}
+.gh .repo{font-size:44px;font-weight:600;color:var(--mut)} .gh .repo b{color:var(--txt);font-weight:800}
+.gh .d{font-size:40px;color:var(--mut);margin-top:22px;line-height:1.5}
+.star{font-size:150px;font-weight:900;color:var(--y);margin-top:50px;letter-spacing:-0.03em}
+.pill{display:inline-block;border-radius:999px;padding:12px 30px;font-size:36px;font-weight:800}
+/* mac */
+.mac{left:60px;right:60px;top:330px;height:1100px;border-radius:30px;overflow:hidden;background:linear-gradient(160deg,#27407A,#5A3E86 60%,#9C4F7A);border:3px solid #3A4766}
+.menubar{position:absolute;left:0;right:0;top:0;height:54px;background:rgba(10,12,20,.55);font-size:26px;font-weight:700;color:#fff;padding:12px 26px}
+.dock{position:absolute;left:150px;right:150px;bottom:26px;height:120px;border-radius:30px;background:rgba(255,255,255,.22);display:flex;justify-content:space-around;align-items:center}
+.ic{width:86px;height:86px;border-radius:22px}
+.calc{position:absolute;left:300px;top:250px;width:360px;height:520px;border-radius:26px;background:#1E1E1E;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.calc .scr{color:#fff;font-size:96px;text-align:right;font-weight:300;height:140px}
+.calc .keys{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.calc .keys i{display:block;height:68px;border-radius:50%;background:#505050}
+.calc .keys i.o{background:#FF9F0A}
+.voice{left:140px;right:140px;top:740px;padding:34px 40px;border-radius:40px;background:rgba(8,10,18,.88);border:2px solid #4B5675;font-size:52px;font-weight:800;text-align:center}
+.wave{display:flex;justify-content:center;gap:10px;margin-bottom:18px}
+.wave i{display:block;width:12px;border-radius:6px;background:var(--y)}
+.kbd{font-size:30px;color:var(--mut);font-weight:700;margin-top:12px}
+/* compare */
+.cmp{left:60px;right:60px;top:360px}
+.row{display:grid;grid-template-columns:200px 1fr 1fr;gap:16px;margin-bottom:18px;align-items:stretch}
+.row>div{border-radius:26px;padding:30px 26px;font-size:40px;font-weight:700;line-height:1.35;text-align:center;display:flex;align-items:center;justify-content:center}
+.row .k{background:transparent;color:var(--mut);font-size:36px}
+.row .a{background:#22232B;color:#B8BCC8;border:2px solid #34363F}
+.row .b{background:#10261A;color:#fff;border:3px solid var(--g)}
+.hrow>div{padding:18px;font-size:38px;font-weight:900}
+.free{left:0;right:0;top:1150px;text-align:center}
+/* bullets */
+.bl{left:70px;right:70px;padding:44px 50px}
+.bl .t{font-size:58px;font-weight:900;margin-bottom:10px}
+.bl .v{font-size:44px;font-weight:600;color:#C9CEDA;line-height:1.45}
+/* fake */
+.url{left:90px;right:90px;padding:30px 40px;font-size:50px;font-weight:700;border-radius:24px;background:#fff;color:#222;display:flex;align-items:center;gap:22px}
+.url .lock{width:30px;height:36px;border-radius:6px;background:#AAA}
+.x{font-size:70px;font-weight:900;color:var(--r);margin-left:auto}
+.ok{font-size:70px;font-weight:900;color:var(--g);margin-left:auto}
+/* ig */
+.ig{left:80px;right:80px;top:300px;height:1180px;border-radius:40px;background:#fff;color:#111;overflow:hidden}
+.ig .top{padding:34px 40px;font-size:38px;font-weight:800;border-bottom:2px solid #eee}
+.cm{display:flex;gap:22px;padding:26px 40px;align-items:flex-start;font-size:38px;line-height:1.4}
+.av{width:76px;height:76px;border-radius:50%;flex:none}
+.cm .n{font-weight:800;margin-right:10px}
+.inp{position:absolute;left:30px;right:30px;bottom:30px;height:100px;border-radius:50px;border:2px solid #ddd;font-size:42px;padding:24px 40px;color:#111}
+.dm{left:120px;right:120px;top:1000px;padding:36px 40px;border-radius:34px;background:#3B5BFF;color:#fff;font-size:40px;font-weight:700;line-height:1.5;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.dm .h{font-size:32px;opacity:.85;margin-bottom:8px}
+.caret::after{content:'▍';color:#3B5BFF}
+</style>
+<div class="stage">
+
+  <!-- S0 cover (0-2.0) -->
+  <div class="abs" style="left:0;top:0;width:1080px;height:1230px" data-in="0" data-dur="0.01" data-out="2.0" data-zoom="0.06">
+    <svg width="1080" height="1230" viewBox="0 0 1080 1230">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1430"/><stop offset="1" stop-color="#26346A"/></linearGradient>
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFE27A" stop-opacity=".9"/><stop offset="1" stop-color="#FFE27A" stop-opacity="0"/></radialGradient>
+        <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FC2FF"/><stop offset="1" stop-color="#5B8CFF"/></linearGradient>
+      </defs>
+      <rect width="1080" height="1230" fill="url(#sky)"/>
+      <!-- city -->
+      <g fill="#111A38">
+        <rect x="0" y="560" width="140" height="500"/><rect x="150" y="470" width="110" height="590"/><rect x="270" y="610" width="150" height="450"/>
+        <rect x="640" y="520" width="130" height="540"/><rect x="780" y="430" width="120" height="630"/><rect x="910" y="580" width="170" height="480"/>
+      </g>
+      <g fill="#F7C948" opacity=".75">
+        <rect x="30" y="600" width="20" height="26"/><rect x="80" y="660" width="20" height="26"/><rect x="180" y="520" width="20" height="26"/><rect x="220" y="600" width="20" height="26"/>
+        <rect x="300" y="650" width="20" height="26"/><rect x="680" y="570" width="20" height="26"/><rect x="720" y="660" width="20" height="26"/><rect x="820" y="480" width="20" height="26"/>
+        <rect x="860" y="560" width="20" height="26"/><rect x="950" y="630" width="20" height="26"/><rect x="1020" y="700" width="20" height="26"/>
+      </g>
+      <!-- moon -->
+      <circle cx="560" cy="150" r="54" fill="#F3EBD0" opacity=".9"/>
+      <!-- pain: endless clicking -->
+      <g transform="translate(110,150) rotate(-8)">
+        <rect width="330" height="190" rx="30" fill="#FF4D57"/>
+        <text x="165" y="86" text-anchor="middle" font-family="P" font-weight="800" font-size="44" fill="#fff">오늘 클릭</text>
+        <text x="165" y="160" text-anchor="middle" font-family="P" font-weight="900" font-size="72" fill="#fff">999+</text>
+      </g>
+      <g fill="#FFFFFF" opacity=".9" font-family="P" font-weight="900" font-size="40">
+        <text x="120" y="420" transform="rotate(-12 120 420)">클릭</text><text x="380" y="400" transform="rotate(10 380 400)">클릭</text><text x="250" y="470">클릭</text>
+      </g>
+      <!-- desk -->
+      <rect x="0" y="1060" width="1080" height="170" fill="#2A2238"/>
+      <rect x="0" y="1050" width="1080" height="20" fill="#3B3150"/>
+      <!-- person -->
+      <g transform="translate(300,560)">
+        <path d="M-40 500 Q20 330 180 320 Q340 330 400 500 Z" fill="#E86A3A"/>
+        <rect x="150" y="260" width="60" height="80" fill="#F1C7A4"/>
+        <ellipse cx="180" cy="190" rx="118" ry="132" fill="#F6D2B2"/>
+        <path d="M62 170 Q70 40 190 48 Q300 52 300 170 Q270 110 190 112 Q110 112 62 170Z" fill="#2B2030"/>
+        <ellipse cx="135" cy="190" rx="16" ry="22" fill="#1C1420"/><ellipse cx="228" cy="190" rx="16" ry="22" fill="#1C1420"/>
+        <path d="M110 150 q25 -18 50 -4 M205 146 q25 -14 50 4" stroke="#2B2030" stroke-width="9" fill="none" stroke-linecap="round"/>
+        <path d="M150 268 q32 -16 64 0" stroke="#7A2B2B" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M300 120 q14 26 0 40 q-14 -14 0 -40z" fill="#8FD3FF"/>
+        <!-- hand -->
+        <ellipse cx="400" cy="330" rx="46" ry="52" fill="#F6D2B2"/>
+      </g>
+      <!-- laptop -->
+      <g transform="translate(540,760)">
+        <path d="M0 0 h380 a14 14 0 0 1 14 14 v250 h-408 v-250 a14 14 0 0 1 14 -14z" fill="#C9CDD6"/>
+        <rect x="16" y="16" width="362" height="232" rx="6" fill="url(#scr)"/>
+        <rect x="-50" y="262" width="494" height="30" rx="10" fill="#AEB3BE"/>
+        <circle cx="140" cy="120" r="40" fill="#fff" opacity=".85"/><rect x="200" y="96" width="130" height="16" rx="8" fill="#fff" opacity=".7"/><rect x="200" y="128" width="90" height="16" rx="8" fill="#fff" opacity=".5"/>
+      </g>
+      <!-- flying cursor + companion -->
+      <circle cx="770" cy="400" r="190" fill="url(#glow)"/>
+      <g transform="translate(700,300) rotate(-12)">
+        <path d="M0 0 L0 190 L48 148 L82 226 L118 210 L84 134 L148 134 Z" fill="#FFFFFF" stroke="#0D1220" stroke-width="10" stroke-linejoin="round"/>
+      </g>
+      <g transform="translate(880,300)">
+        <circle r="52" fill="#FFD43B"/><circle cx="-16" cy="-6" r="8" fill="#0D1220"/><circle cx="16" cy="-6" r="8" fill="#0D1220"/>
+        <path d="M-16 16 q16 14 32 0" stroke="#0D1220" stroke-width="6" fill="none" stroke-linecap="round"/>
+      </g>
+      <path d="M560 700 q60 -160 140 -260" stroke="#FFD43B" stroke-width="8" stroke-dasharray="4 22" stroke-linecap="round" fill="none" opacity=".8"/>
+    </svg>
+  </div>
+  <div class="abs band" data-in="0" data-dur="0.01" data-out="2.0"></div>
+  <div class="abs sub" data-in="0" data-dur="0.01" data-out="2.0">하루 종일 똑같은 클릭, 손목 아프죠?</div>
+  <div class="abs ttl" data-in="0" data-dur="0.01" data-out="2.0">말만 하면 <b>대신 클릭</b><br>이건 무료다</div>
+
+  <!-- S1 talk -> click (2.0-4.0) -->
+  <div class="abs big" style="top:560px;font-size:120px;line-height:1.3" data-in="2.0" data-out="4.0" data-anim="pop">🎙 말하면<br><span style="color:var(--y)">↓</span><br>🖱 <span style="color:var(--y)">대신 클릭</span></div>
+
+  <!-- S2 github (4.0-6.6) -->
+  <div class="abs box gh" data-in="4.0" data-out="6.6" data-anim="up">
+    <div class="repo">walidboulanouar / <b>freefall</b></div>
+    <div class="d">Talk, it clicks. 말하면 화면을 보고 대신 누르는 음성·화면 AI</div>
+    <div class="star">★ <span data-count="46700" data-c0="4.3" data-c1="5.8">0</span></div>
+    <div style="margin-top:30px;display:flex;gap:18px;flex-wrap:wrap">
+      <span class="pill" style="background:var(--y);color:#111" data-in="5.2" data-anim="pop">공개 14일 만에</span>
+      <span class="pill" style="background:#22304F;color:#CFE0FF" data-in="5.5" data-anim="pop">MIT 오픈소스</span>
+    </div>
+  </div>
+
+  <!-- S3 mac demo (6.6-12.0) -->
+  <div class="abs mac" data-in="6.6" data-out="12.0" data-anim="fade">
+    <div class="menubar"> Finder &nbsp;&nbsp;파일 &nbsp;&nbsp;편집 <span style="float:right">● freefall</span></div>
+    <div class="calc" data-in="10.9" data-anim="pop" data-dur="0.25">
+      <div class="scr">0</div>
+      <div class="keys"><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="o"></i></div>
+    </div>
+    <div class="dock">
+      <div class="ic" style="background:#3D8BFF"></div><div class="ic" style="background:#34C759"></div><div class="ic" style="background:#FF3B30"></div>
+      <div class="ic" id="calcicon" style="background:#2B2B2B;position:relative"><div style="position:absolute;inset:16px;border-radius:10px;background:#FF9F0A"></div></div>
+      <div class="ic" style="background:#AF52DE"></div><div class="ic" style="background:#FFCC00"></div>
+    </div>
+    <div class="abs" id="ripple" style="width:140px;height:140px;border-radius:50%;border:8px solid var(--y);opacity:0"></div>
+    <div class="abs" id="cur" style="width:80px;height:110px;opacity:0">
+      <svg width="80" height="110" viewBox="0 0 150 230"><path d="M0 0 L0 190 L48 148 L82 226 L118 210 L84 134 L148 134 Z" fill="#fff" stroke="#0D1220" stroke-width="12" stroke-linejoin="round"/></svg>
+      <div style="position:absolute;left:62px;top:-26px;width:46px;height:46px;border-radius:50%;background:var(--y);box-shadow:0 0 30px var(--y)"></div>
+    </div>
+  </div>
+  <div class="abs voice" data-in="6.9" data-out="9.4" data-anim="up">
+    <div class="wave" id="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <span data-in="7.1" data-type="9">"계산기 열어 줘"</span>
+    <div class="kbd">⌃ Space 누르고 말하기</div>
+  </div>
+
+  <!-- S4 compare (12.0-17.5) -->
+  <div class="abs cmp" data-in="12.0" data-out="17.5" data-anim="fade">
+    <div class="row hrow"><div class="k"></div><div class="a">오픈AI<br>스카이다이브</div><div class="b" style="color:var(--g)">프리폴</div></div>
+    <div class="row" data-in="12.3" data-anim="up"><div class="k">가격</div><div class="a">챗GPT 프로<br>월 $100부터</div><div class="b"><span data-in="14.6" data-anim="pop" style="color:var(--y);font-size:52px;font-weight:900">무료</span></div></div>
+    <div class="row" data-in="15.4" data-anim="up"><div class="k">AI</div><div class="a">오픈AI만</div><div class="b">클로드·제미나이<br>내 컴퓨터 AI</div></div>
+    <div class="row" data-in="16.1" data-anim="up"><div class="k">코드</div><div class="a">비공개</div><div class="b">전부 공개</div></div>
+  </div>
+  <div class="abs free" data-in="16.5" data-out="17.5" data-anim="fade" style="font-size:34px;color:var(--mut);font-weight:600">모델 사용료는 쓰는 만큼 · 내 컴퓨터 AI는 키 없이</div>
+
+  <!-- S5 bullets (17.5-23.0) -->
+  <div class="abs box bl" style="top:330px" data-in="17.6" data-out="23.0" data-anim="left">
+    <div class="t">⚡ 바로 실행</div><div class="v">스크롤·탭 넘기기는 AI 부르지 않고 즉시</div></div>
+  <div class="abs box bl" style="top:690px;border-color:var(--y)" data-in="19.6" data-out="23.0" data-anim="left">
+    <div class="t">✋ 먼저 물어봄</div><div class="v">결제·삭제·비밀번호 입력 전엔 꼭 확인</div></div>
+  <div class="abs box bl" style="top:1050px" data-in="21.6" data-out="23.0" data-anim="left">
+    <div class="t">⎋ 비상 정지</div><div class="v">Esc 두 번이면 하던 일 전부 멈춤</div></div>
+
+  <!-- S6 fake sites (23.0-25.5) -->
+  <div class="abs big" style="top:300px;font-size:76px;color:var(--r)" data-in="23.0" data-out="25.5" data-anim="pop">⚠ 가짜 주의</div>
+  <div class="abs url" style="top:480px" data-in="23.2" data-out="25.5" data-anim="up"><span class="lock"></span>freefall.site<span class="x" data-in="23.7" data-anim="stamp" data-dur="0.2">✕</span></div>
+  <div class="abs url" style="top:640px" data-in="23.4" data-out="25.5" data-anim="up"><span class="lock"></span>freefall.sh<span class="x" data-in="23.9" data-anim="stamp" data-dur="0.2">✕</span></div>
+  <div class="abs url" style="top:800px;font-size:40px;border:5px solid var(--g)" data-in="24.3" data-out="25.5" data-anim="up"><span class="lock" style="background:var(--g)"></span>github.com/walidboulanouar/freefall<span class="ok">✓</span></div>
+
+  <!-- S7 comment -> DM (25.5-31.5) -->
+  <div class="abs ig" data-in="25.5" data-anim="up">
+    <div class="top">댓글</div>
+    <div class="cm"><div class="av" style="background:#F3B6C7"></div><div><span class="n">jiwoo.k</span>이거 맥에서 바로 돼요?</div></div>
+    <div class="cm"><div class="av" style="background:#B6D7F3"></div><div><span class="n">ai_mina</span>프리폴</div></div>
+    <div class="cm"><div class="av" style="background:#C8F3B6"></div><div><span class="n">dev_hoon</span>프리폴</div></div>
+    <div class="cm" data-in="27.3" data-anim="up"><div class="av" style="background:#FFD43B"></div><div><span class="n">나</span>프리폴</div></div>
+    <div class="inp"><span data-in="25.9" data-out="27.3" data-type="4">프리폴</span></div>
+  </div>
+  <div class="abs dm" data-in="28.5" data-anim="pop">
+    <div class="h">📩 @linkm0615 님이 메시지를 보냈어요</div>
+    ・프리폴 공식 링크<br>・설치법 한 줄<br>・키 없이 먼저 써 보는 법
+  </div>
+
+  <div class="abs hd" data-in="2.0" data-dur="0.01">@linkm0615</div>
+
+  <!-- captions -->
+  <div class="abs cap" data-in="2.0" data-out="4.0" data-dur="0.12">이제 말만 하세요<br>AI가 <b>대신 눌러 줘요</b></div>
+  <div class="abs cap" data-in="4.0" data-out="6.6" data-dur="0.12">이름은 프리폴<br>2주 만에 <b>깃허브 별 4만 6천</b></div>
+  <div class="abs cap" data-in="6.6" data-out="9.2" data-dur="0.12">"계산기 열어 줘" 하면</div>
+  <div class="abs cap" data-in="9.2" data-out="12.0" data-dur="0.12">커서가 날아가서<br><b>직접 열어 줘요</b></div>
+  <div class="abs cap" data-in="12.0" data-out="14.5" data-dur="0.12">스카이다이브는 <b>월 $100부터</b></div>
+  <div class="abs cap" data-in="14.5" data-out="17.5" data-dur="0.12">프리폴은 통째로 <b>무료</b><br>클로드도 붙여요</div>
+  <div class="abs cap" data-in="17.5" data-out="19.5" data-dur="0.12">스크롤·탭 넘기기는<br>AI 없이 <b>바로</b></div>
+  <div class="abs cap" data-in="19.5" data-out="21.5" data-dur="0.12">결제·삭제·비밀번호는<br><b>꼭 먼저 물어봐요</b></div>
+  <div class="abs cap" data-in="21.5" data-out="23.0" data-dur="0.12"><b>Esc 두 번</b>이면 바로 멈춤</div>
+  <div class="abs cap" data-in="23.0" data-out="25.5" data-dur="0.12">근데 벌써<br><b>가짜 사이트</b>가 돌아요</div>
+  <div class="abs cap" data-in="25.5" data-out="28.5" data-dur="0.12">댓글에 <b>프리폴</b> 남기시면</div>
+  <div class="abs cap" data-in="28.5" data-dur="0.12" style="top:1660px">공식 링크랑 <b>설치법</b> 보내 드릴게요</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const base = window.render;
+  const clamp = x => Math.max(0, Math.min(1, x)), ease = x => 1 - Math.pow(1 - x, 3);
+  const cur = document.getElementById('cur'), rip = document.getElementById('ripple');
+  const waves = [...document.querySelectorAll('#wave i')];
+  const counts = [...document.querySelectorAll('[data-count]')];
+  window.render = t => {
+    base(t);
+    for (const c of counts) { const p = ease(clamp((t - +c.dataset.c0) / (+c.dataset.c1 - +c.dataset.c0))); c.textContent = Math.round(+c.dataset.count * p).toLocaleString('en-US'); }
+    waves.forEach((w, i) => { const a = t > 6.9 && t < 9.0 ? 0.5 + 0.5 * Math.abs(Math.sin(t * 9 + i * 1.3)) : 0.15; w.style.height = (14 + a * 70) + 'px'; });
+    // cursor flies from screen centre to the calculator icon in the dock (mac box coords)
+    const p = ease(clamp((t - 9.3) / 1.2));
+    const x0 = 440, y0 = 420, x1 = 505, y1 = 965; // icon at dock
+    const x = x0 + (x1 - x0) * p, y = y0 + (y1 - y0) * p - Math.sin(p * Math.PI) * 220;
+    cur.style.left = x + 'px'; cur.style.top = y + 'px';
+    cur.style.opacity = t >= 9.2 && t < 12 ? 1 : 0;
+    const q = clamp((t - 10.5) / 0.5);
+    rip.style.left = (x1 - 50) + 'px'; rip.style.top = (y1 - 40) + 'px';
+    rip.style.opacity = t > 10.5 && t < 11.0 ? 1 - q : 0; rip.style.transform = `scale(${0.4 + q})`;
+  };
+  window.render(0);
+});
+</script>
