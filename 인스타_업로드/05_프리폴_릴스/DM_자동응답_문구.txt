@@ -1,0 +1,16 @@
+[댓글 키워드] 프리폴
+
+[자동 DM 내용]
+프리폴 보내 드려요 🙌
+
+① 공식 링크 (여기서만 받으세요)
+https://github.com/walidboulanouar/freefall
+※ freefall.site, freefall.sh 등은 공식이 아니에요.
+
+② 설치법 한 줄 (맥 터미널에 붙여넣기)
+curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh
+
+③ 키 없이 먼저 써 보기
+처음 화면에서 모델을 'Demo'로 고르면 키 없이, 실제 클릭 없이 연습해 볼 수 있어요.
+
+참고: 맥은 애플 실리콘(M1 이상), macOS 14 이상이에요.
