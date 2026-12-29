@@ -24,7 +24,8 @@ tts = TTS(model="supertonic-2", auto_download=True)
 voice = tts.get_voice_style(cfg.get("voice", "M1"))
 sr = tts.sample_rate
 stt = WhisperModel("small", device="cpu", compute_type="int8")
-LEAD, GAP, TAIL = 0.06, 0.12, 1.0
+LEAD, GAP, TAIL = 0.03, cfg.get("gap", 0.03), 0.8
+POST = cfg.get("post", None)  # e.g. {"tempo": 1.2, "pitch": 1.5}: pitch-kept speed-up, slight pitch lift, punch
 
 def norm(s):
     s = s.replace("|", "").replace("**", "")
@@ -45,6 +46,15 @@ def listen(w):
     segs, _ = stt.transcribe(np.frombuffer(y, dtype=np.float32), language="ko", condition_on_previous_text=False)
     return " ".join(s.text.strip() for s in segs)
 
+def post(w):
+    if not POST: return w
+    p = 2 ** (POST.get("pitch", 0) / 12); tempo = POST.get("tempo", 1.0)
+    f = (f"asetrate={int(sr*p)},aresample={sr},atempo={tempo/p:.5f},"
+         "equalizer=f=3200:t=q:w=1.2:g=3,acompressor=threshold=-22dB:ratio=3:attack=4:release=60:makeup=2")
+    y = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f,
+                        "-ar", str(sr), "-f", "f32le", "-"], input=w.astype(np.float32).tobytes(), capture_output=True).stdout
+    return np.frombuffer(y, dtype=np.float32).copy()
+
 def trim(w):
     # keep soft onsets/endings: low threshold, generous padding
     idx = np.where(np.abs(w) > 0.003)[0]
@@ -59,7 +69,7 @@ for i, L in enumerate(lines):
     best = None
     for sp in cfg.get("speeds", [1.3, 1.25, 1.2, 1.15]):
         w, _ = tts.synthesize(L["say"].replace("|", ""), voice_style=voice, lang="ko", speed=sp, silence_duration=0.05)
-        w = trim(np.asarray(w, dtype=np.float32).squeeze())
+        w = trim(post(trim(np.asarray(w, dtype=np.float32).squeeze())))
         heard = listen(w)
         chk = L.get("check", L["say"]); chk = chk if isinstance(chk, list) else [chk]
         e = min(cer(c, heard) for c in chk)
@@ -70,7 +80,7 @@ for i, L in enumerate(lines):
     failed |= not ok
     dur = len(w) / sr
     last = i == len(lines) - 1
-    seg_len = max(b - a, LEAD + dur + (TAIL if last else GAP))
+    seg_len = LEAD + dur + (TAIL if last else GAP)  # scenes follow the voice: no dead air
     v0 = t_new + LEAD
     clips.append((v0, w))
     # subtitle chunks over the voiced span, split at "|" and timed by spoken length

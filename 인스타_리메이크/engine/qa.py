@@ -78,8 +78,10 @@ rate = syl / voiced
 y = librosa.resample(nar.astype(np.float32), orig_sr=sr, target_sr=16000)
 f0, _, _ = librosa.pyin(y, fmin=60, fmax=400, sr=16000); f = f0[~np.isnan(f0)]; stn = 12 * np.log2(f / np.median(f))
 rng = np.percentile(stn, 90) - np.percentile(stn, 10)
-check("말 속도", 5.5 <= rate <= 8.0, f"초당 {rate:.1f}음절 (빠른 숏폼 기준 5.5~8)")
-check("억양 폭 (텐션)", rng >= 8.0 and np.median(f) >= 120, f"억양 폭 {rng:.1f}반음 (8 이상), 평균 음높이 {np.median(f):.0f}Hz (120Hz 이상)")
+check("말 속도", 7.0 <= rate <= 9.5, f"초당 {rate:.1f}음절 (빠른 숏폼 기준 7~9.5)")
+check("억양 폭 (텐션)", rng >= 8.0 and np.median(f) >= 150, f"억양 폭 {rng:.1f}반음 (8 이상), 평균 음높이 {np.median(f):.0f}Hz (150Hz 이상)")
+gaps = [b["voice_start"] - a["voice_end"] for a, b in zip(lines, lines[1:])]
+check("문장 사이 쉼", max(gaps) <= 0.25, f"최대 {max(gaps):.2f}초, 평균 {np.mean(gaps):.2f}초 (0.25초 이하)")
 
 # G. length
 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4], capture_output=True, text=True).stdout)
