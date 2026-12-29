@@ -86,15 +86,14 @@ html,body{background:var(--bg)}
       </g>
       <!-- moon -->
       <circle cx="560" cy="150" r="54" fill="#F3EBD0" opacity=".9"/>
-      <!-- receipt flying away -->
-      <g transform="translate(120,190) rotate(-10)">
-        <rect width="300" height="330" rx="10" fill="#FFFFFF"/>
-        <path d="M0 330 l25 22 l25 -22 l25 22 l25 -22 l25 22 l25 -22 l25 22 l25 -22 l25 22 l25 -22 l25 22 l25 -22 V330Z" fill="#FFFFFF"/>
-        <text x="30" y="70" font-family="P" font-weight="800" font-size="34" fill="#222">ChatGPT Pro</text>
-        <rect x="30" y="100" width="240" height="8" fill="#DDD"/><rect x="30" y="130" width="180" height="8" fill="#DDD"/>
-        <text x="30" y="250" font-family="P" font-weight="900" font-size="64" fill="#222">$100</text>
-        <text x="200" y="250" font-family="P" font-weight="700" font-size="32" fill="#888">/월</text>
-        <path d="M40 170 L270 320 M270 170 L40 320" stroke="#FF4D57" stroke-width="18" stroke-linecap="round"/>
+      <!-- pain: endless clicking -->
+      <g transform="translate(110,150) rotate(-8)">
+        <rect width="330" height="190" rx="30" fill="#FF4D57"/>
+        <text x="165" y="86" text-anchor="middle" font-family="P" font-weight="800" font-size="44" fill="#fff">오늘 클릭</text>
+        <text x="165" y="160" text-anchor="middle" font-family="P" font-weight="900" font-size="72" fill="#fff">999+</text>
+      </g>
+      <g fill="#FFFFFF" opacity=".9" font-family="P" font-weight="900" font-size="40">
+        <text x="120" y="420" transform="rotate(-12 120 420)">클릭</text><text x="380" y="400" transform="rotate(10 380 400)">클릭</text><text x="250" y="470">클릭</text>
       </g>
       <!-- desk -->
       <rect x="0" y="1060" width="1080" height="170" fill="#2A2238"/>
@@ -107,7 +106,7 @@ html,body{background:var(--bg)}
         <path d="M62 170 Q70 40 190 48 Q300 52 300 170 Q270 110 190 112 Q110 112 62 170Z" fill="#2B2030"/>
         <ellipse cx="135" cy="190" rx="16" ry="22" fill="#1C1420"/><ellipse cx="228" cy="190" rx="16" ry="22" fill="#1C1420"/>
         <path d="M110 150 q25 -18 50 -4 M205 146 q25 -14 50 4" stroke="#2B2030" stroke-width="9" fill="none" stroke-linecap="round"/>
-        <ellipse cx="182" cy="262" rx="26" ry="32" fill="#7A2B2B"/>
+        <path d="M150 268 q32 -16 64 0" stroke="#7A2B2B" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M300 120 q14 26 0 40 q-14 -14 0 -40z" fill="#8FD3FF"/>
         <!-- hand -->
         <ellipse cx="400" cy="330" rx="46" ry="52" fill="#F6D2B2"/>
       </g>
@@ -131,8 +130,8 @@ html,body{background:var(--bg)}
     </svg>
   </div>
   <div class="abs band" data-in="0" data-dur="0.01" data-out="2.0"></div>
-  <div class="abs sub" data-in="0" data-dur="0.01" data-out="2.0">말하면 대신 클릭해 주는 AI</div>
-  <div class="abs ttl" data-in="0" data-dur="0.01" data-out="2.0">월 100달러 AI 대신<br><b>이건 무료다</b></div>
+  <div class="abs sub" data-in="0" data-dur="0.01" data-out="2.0">하루 종일 똑같은 클릭, 손목 아프죠?</div>
+  <div class="abs ttl" data-in="0" data-dur="0.01" data-out="2.0">말만 하면 <b>대신 클릭</b><br>이건 무료다</div>
 
   <!-- S1 talk -> click (2.0-4.0) -->
   <div class="abs big" style="top:560px;font-size:120px;line-height:1.3" data-in="2.0" data-out="4.0" data-anim="pop">🎙 말하면<br><span style="color:var(--y)">↓</span><br>🖱 <span style="color:var(--y)">대신 클릭</span></div>
@@ -212,7 +211,7 @@ html,body{background:var(--bg)}
   <div class="abs hd" data-in="2.0" data-dur="0.01">@linkm0615</div>
 
   <!-- captions -->
-  <div class="abs cap" data-in="2.0" data-out="4.0" data-dur="0.12">말로 시키면 화면 보고<br><b>대신 클릭</b>해 줘요</div>
+  <div class="abs cap" data-in="2.0" data-out="4.0" data-dur="0.12">이제 말만 하세요<br>AI가 <b>대신 눌러 줘요</b></div>
   <div class="abs cap" data-in="4.0" data-out="6.6" data-dur="0.12">이름은 프리폴<br>2주 만에 <b>깃허브 별 4만 6천</b></div>
   <div class="abs cap" data-in="6.6" data-out="9.2" data-dur="0.12">"계산기 열어 줘" 하면</div>
   <div class="abs cap" data-in="9.2" data-out="12.0" data-dur="0.12">커서가 날아가서<br><b>직접 열어 줘요</b></div>
