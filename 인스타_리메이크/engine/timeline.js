@@ -9,7 +9,7 @@
       const tin = parseFloat(e.dataset.in), tout = e.dataset.out ? parseFloat(e.dataset.out) : 1e9;
       const dur = parseFloat(e.dataset.dur || 0.35), anim = e.dataset.anim || 'fade';
       let p = ease(clamp((t - tin) / dur));
-      let o = clamp((tout - t) / 0.2);
+      let o = clamp((tout - t) / parseFloat(e.dataset.fo || 0.2));
       let op = Math.min(p, o), tr = '';
       if (anim === 'up') tr = `translateY(${(1-p)*50}px)`;
       if (anim === 'pop') tr = `scale(${0.82 + 0.18*p})`;
