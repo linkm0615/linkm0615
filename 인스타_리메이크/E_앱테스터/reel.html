@@ -1,0 +1,294 @@
+<style>
+:root{--bg:#EEE8DD;--bg2:#E4DCCD;--card:#FFFFFF;--line:#DDD5C6;--y:#FFD43B;--g:#1FA855;--r:#E0393E;--txt:#1A1A1A;--mut:#8A8274;--blue:#3B5BFF}
+html,body{background:var(--bg)}
+.stage{width:1080px;height:1920px;background:var(--bg);color:var(--txt)}
+.hd{left:56px;top:60px;font-size:30px;font-weight:700;color:var(--mut)}
+/* cover */
+.band{left:0;right:0;top:1230px;height:690px;background:#05070D}
+.sub{left:0;right:0;top:1300px;text-align:center;font-size:46px;font-weight:700;color:#A3A9B8}
+.ttl{left:0;right:0;top:1390px;text-align:center;font-size:132px;font-weight:900;line-height:1.18;letter-spacing:-0.04em}
+.ttl b{color:var(--y)}
+/* captions */
+.cap{left:50px;right:50px;top:1430px;text-align:center;font-size:56px;font-weight:800;line-height:1.35;color:var(--txt)}
+.cap b{color:var(--r)}
+.capw{color:#fff;text-shadow:0 0 6px #000,0 0 14px #000,0 4px 10px #000}.capw b{color:var(--y)}
+.hl1{left:0;right:0;top:150px;text-align:center;font-size:64px;font-weight:800;line-height:1.2}
+.hl2{left:0;right:0;top:232px;text-align:center;font-size:96px;font-weight:900;letter-spacing:-0.04em}
+.dk{color:var(--txt)}.dk b{color:var(--r)}
+.lt{color:#fff;text-shadow:0 0 8px #000,0 3px 12px #000}.lt b{color:var(--y)}
+.box{background:var(--card);border:2px solid var(--line);border-radius:36px}
+.big{left:0;right:0;text-align:center;font-weight:900}
+/* github */
+.gh{left:90px;right:90px;top:430px;padding:60px 60px}
+.gh .repo{font-size:44px;font-weight:600;color:var(--mut)} .gh .repo b{color:var(--txt);font-weight:800}
+.gh .d{font-size:40px;color:var(--mut);margin-top:22px;line-height:1.5}
+.star{font-size:150px;font-weight:900;color:var(--txt);margin-top:50px;letter-spacing:-0.03em}
+.pill{display:inline-block;border-radius:999px;padding:12px 30px;font-size:36px;font-weight:800}
+/* mac */
+.mac{left:60px;right:60px;top:300px;height:1060px;border-radius:30px;overflow:hidden;background:linear-gradient(160deg,#27407A,#5A3E86 60%,#9C4F7A);border:3px solid #3A4766}
+.menubar{position:absolute;left:0;right:0;top:0;height:54px;background:rgba(10,12,20,.55);font-size:26px;font-weight:700;color:#fff;padding:12px 26px}
+.dock{position:absolute;left:150px;right:150px;bottom:26px;height:120px;border-radius:30px;background:rgba(255,255,255,.22);display:flex;justify-content:space-around;align-items:center}
+.ic{width:86px;height:86px;border-radius:22px}
+.calc{position:absolute;left:300px;top:250px;width:360px;height:520px;border-radius:26px;background:#1E1E1E;padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.calc .scr{color:#fff;font-size:96px;text-align:right;font-weight:300;height:140px}
+.calc .keys{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.calc .keys i{display:block;height:68px;border-radius:50%;background:#505050}
+.calc .keys i.o{background:#FF9F0A}
+.voice{left:140px;right:140px;top:740px;padding:34px 40px;border-radius:40px;background:rgba(8,10,18,.88);border:2px solid #4B5675;font-size:52px;font-weight:800;text-align:center}
+.wave{display:flex;justify-content:center;gap:10px;margin-bottom:18px}
+.wave i{display:block;width:12px;border-radius:6px;background:var(--y)}
+.kbd{font-size:30px;color:var(--mut);font-weight:700;margin-top:12px}
+/* compare */
+.cmp{left:60px;right:60px;top:360px}
+.row{display:grid;grid-template-columns:200px 1fr 1fr;gap:16px;margin-bottom:18px;align-items:stretch}
+.row>div{border-radius:26px;padding:30px 26px;font-size:40px;font-weight:700;line-height:1.35;text-align:center;display:flex;align-items:center;justify-content:center}
+.row .k{background:transparent;color:var(--mut);font-size:36px}
+.row .a{background:#E4DED3;color:#6F6A60;border:2px solid #D6CFC2}
+.row .b{background:#fff;color:var(--txt);border:3px solid var(--g)}
+.hrow>div{padding:18px;font-size:38px;font-weight:900}
+.free{left:0;right:0;top:1150px;text-align:center}
+/* bullets */
+.bl{left:70px;right:70px;padding:44px 50px}
+.bl .t{font-size:58px;font-weight:900;margin-bottom:10px}
+.bl .v{font-size:44px;font-weight:600;color:#55504A;line-height:1.45}
+/* fake */
+.url{left:90px;right:90px;padding:30px 40px;font-size:50px;font-weight:700;border-radius:24px;background:#fff;border:2px solid var(--line);color:#222;display:flex;align-items:center;gap:22px}
+.url .lock{width:30px;height:36px;border-radius:6px;background:#AAA}
+.x{font-size:70px;font-weight:900;color:var(--r);margin-left:auto}
+.ok{font-size:70px;font-weight:900;color:var(--g);margin-left:auto}
+/* ig */
+.ig{left:80px;right:80px;top:260px;height:1100px;border-radius:40px;background:#fff;color:#111;overflow:hidden}
+.ig .top{padding:34px 40px;font-size:38px;font-weight:800;border-bottom:2px solid #eee}
+.cm{display:flex;gap:22px;padding:26px 40px;align-items:flex-start;font-size:38px;line-height:1.4}
+.av{width:76px;height:76px;border-radius:50%;flex:none}
+.cm .n{font-weight:800;margin-right:10px}
+.inp{position:absolute;left:30px;right:30px;bottom:30px;height:100px;border-radius:50px;border:2px solid #ddd;font-size:42px;padding:24px 40px;color:#111}
+.dm{left:120px;right:120px;top:930px;padding:36px 40px;border-radius:34px;background:#3B5BFF;color:#fff;font-size:40px;font-weight:700;line-height:1.5;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.dm .h{font-size:32px;opacity:.85;margin-bottom:8px}
+.caret::after{content:'▍';color:#3B5BFF}
+
+/* phones grid */
+.grid{left:150px;right:150px;top:420px;display:grid;grid-template-columns:repeat(5,1fr);gap:26px}
+.ph{height:170px;border-radius:26px;background:#1A1A1A;padding:10px;position:relative}
+.ph .s{position:absolute;inset:10px;border-radius:18px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:48px}
+.ph.i .s{background:#F4F6FF}
+/* persona */
+.pc{left:70px;right:70px;top:330px;height:1040px;padding:50px;display:flex;flex-direction:column;align-items:center}
+.pc .who{font-size:64px;font-weight:900}
+.pc .tag{font-size:38px;color:var(--mut);font-weight:700;margin-top:10px}
+.pc .phone{margin-top:46px;width:440px;height:700px;border-radius:50px;background:#1A1A1A;padding:16px;position:relative}
+.pc .scr{position:absolute;inset:16px;border-radius:36px;background:#fff;overflow:hidden;padding:40px 34px}
+.tap{position:absolute;width:110px;height:110px;border-radius:50%;border:10px solid var(--r);opacity:0}
+/* result */
+.res{left:90px;right:90px;top:380px;padding:56px}
+.res .app{font-size:46px;font-weight:800}
+.res .k{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+.res .k>div{background:#F6F2EA;border-radius:28px;padding:34px 20px;text-align:center}
+.res .n{font-size:110px;font-weight:900;letter-spacing:-0.03em;line-height:1.1}
+.res .l{font-size:36px;color:var(--mut);font-weight:700}
+/* report */
+.rp{left:90px;right:90px;top:340px;padding:46px}
+.rp .h{font-size:44px;font-weight:900}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.shots div{height:330px;border-radius:20px;background:#EDE7DC;position:relative;border:2px solid var(--line)}
+.shots b{position:absolute;left:12px;top:10px;width:54px;height:54px;border-radius:50%;background:var(--r);color:#fff;font-size:32px;display:flex;align-items:center;justify-content:center}
+.sev{display:inline-block;margin-top:30px;padding:12px 26px;border-radius:999px;font-size:34px;font-weight:900;color:#fff;background:var(--r)}
+.fol{left:330px;width:420px;top:1180px;height:110px;border-radius:24px;background:#3B5BFF;color:#fff;font-size:48px;font-weight:900;display:flex;align-items:center;justify-content:center}
+</style>
+<div class="stage">
+
+  <!-- S0 cold open: solved state (0-2.0) -->
+  <div class="abs" style="left:0;top:0;width:1080px;height:1920px" data-in="0" data-dur="0.01" data-out="2.0" data-zoom="0.05">
+    <svg width="1080" height="1920" viewBox="0 0 1080 1920">
+      <defs>
+        <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFB45A" stop-opacity=".5"/><stop offset="1" stop-color="#FFB45A" stop-opacity="0"/></radialGradient>
+        <g id="bot"><circle r="30" fill="#FFD43B"/><circle cx="-10" cy="-4" r="5" fill="#1A1A1A"/><circle cx="10" cy="-4" r="5" fill="#1A1A1A"/><path d="M-10 9 q10 9 20 0" stroke="#1A1A1A" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+        <g id="mph"><rect x="-55" y="-95" width="110" height="190" rx="18" fill="#1A1A1A"/><rect x="-47" y="-85" width="94" height="170" rx="12" fill="#F4F7FF"/>
+          <rect x="-35" y="-60" width="70" height="12" rx="6" fill="#C9D2E8"/><rect x="-35" y="-38" width="50" height="12" rx="6" fill="#C9D2E8"/><rect x="-35" y="40" width="70" height="26" rx="13" fill="#4C8DFF"/>
+          <use href="#bot" transform="translate(24,12) scale(.75)"/></g>
+      </defs>
+      <rect width="1080" height="1920" fill="#2A2238"/>
+      <circle cx="540" cy="520" r="560" fill="url(#lamp)"/>
+      <!-- wall of 20 phones -->
+      <g>
+        <use href="#mph" transform="translate(140,430) scale(.85)"/><use href="#mph" transform="translate(340,430) scale(.85)"/><use href="#mph" transform="translate(540,430) scale(.85)"/><use href="#mph" transform="translate(740,430) scale(.85)"/><use href="#mph" transform="translate(940,430) scale(.85)"/><use href="#mph" transform="translate(140,630) scale(.85)"/><use href="#mph" transform="translate(340,630) scale(.85)"/><use href="#mph" transform="translate(540,630) scale(.85)"/><use href="#mph" transform="translate(740,630) scale(.85)"/><use href="#mph" transform="translate(940,630) scale(.85)"/><use href="#mph" transform="translate(140,830) scale(.85)"/><use href="#mph" transform="translate(340,830) scale(.85)"/><use href="#mph" transform="translate(540,830) scale(.85)"/><use href="#mph" transform="translate(740,830) scale(.85)"/><use href="#mph" transform="translate(940,830) scale(.85)"/><use href="#mph" transform="translate(140,1030) scale(.85)"/><use href="#mph" transform="translate(340,1030) scale(.85)"/><use href="#mph" transform="translate(540,1030) scale(.85)"/><use href="#mph" transform="translate(740,1030) scale(.85)"/><use href="#mph" transform="translate(940,1030) scale(.85)"/>
+      </g>
+      <!-- bug chips -->
+      <g font-family="P" font-weight="800" font-size="30">
+        <g transform="translate(40,700)"><rect width="200" height="58" rx="29" fill="#FF5C8A"/><text x="100" y="40" text-anchor="middle" fill="#fff">버그 발견 ✓</text></g>
+        <g transform="translate(840,400)"><rect width="200" height="58" rx="29" fill="#4C8DFF"/><text x="100" y="40" text-anchor="middle" fill="#fff">보고서 ✓</text></g>
+        <g transform="translate(800,1000)"><rect width="230" height="58" rx="29" fill="#1FA855"/><text x="115" y="40" text-anchor="middle" fill="#fff">스크린샷 ✓</text></g>
+      </g>
+      <!-- desk + relaxed developer -->
+      <rect x="0" y="1420" width="1080" height="500" fill="#7A4E33"/><rect x="0" y="1408" width="1080" height="22" fill="#94613F"/>
+      <g transform="translate(360,1040)">
+        <path d="M60 110 Q-40 60 -10 -10 Q20 -40 70 0" stroke="#F6D2B2" stroke-width="56" fill="none" stroke-linecap="round"/>
+        <path d="M300 110 Q400 60 370 -10 Q340 -40 290 0" stroke="#F6D2B2" stroke-width="56" fill="none" stroke-linecap="round"/>
+        <path d="M60 110 Q-20 70 0 10" stroke="#3A6B4F" stroke-width="70" fill="none" stroke-linecap="round"/>
+        <path d="M300 110 Q380 70 360 10" stroke="#3A6B4F" stroke-width="70" fill="none" stroke-linecap="round"/>
+        <path d="M-60 400 Q-10 250 180 230 Q370 250 420 400 Z" fill="#3A6B4F"/>
+        <rect x="150" y="190" width="60" height="70" fill="#F1C7A4"/>
+        <ellipse cx="180" cy="110" rx="122" ry="134" fill="#F6D2B2"/>
+        <path d="M58 100 Q60 -40 190 -32 Q310 -26 304 100 Q280 30 196 30 Q110 30 58 100Z" fill="#3B2A1E"/>
+        <path d="M112 110 q22 -24 44 0 M206 110 q22 -24 44 0" stroke="#1C1420" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M128 165 Q180 240 232 165 Z" fill="#7A2B2B"/><path d="M146 172 Q180 190 214 172" stroke="#fff" stroke-width="10" fill="none"/>
+        <ellipse cx="108" cy="160" rx="20" ry="10" fill="#F2A08A" opacity=".7"/><ellipse cx="252" cy="160" rx="20" ry="10" fill="#F2A08A" opacity=".7"/>
+      </g>
+      <g transform="translate(110,1290)"><rect width="130" height="150" rx="20" fill="#F3EFE6"/><path d="M130 40 q50 0 50 40 q0 40 -50 40" stroke="#F3EFE6" stroke-width="18" fill="none"/></g>
+      <g transform="translate(830,1270)"><rect width="150" height="150" rx="16" fill="#FFE88A"/><text x="75" y="95" text-anchor="middle" font-family="P" font-weight="900" font-size="54" fill="#1A1A1A">103</text></g>
+    </svg>
+  </div>
+  <div class="abs hl1 lt" data-in="0" data-dur="0.01" data-out="2.0">클로드 20명이</div>
+  <div class="abs hl2 lt" data-in="0" data-dur="0.01" data-out="2.0">앱 테스트를 <b>끝장냈다</b></div>
+  <div class="abs hl1 dk" data-in="2.0" data-dur="0.01" data-out="4.0">클로드 20명이</div>
+  <div class="abs hl2 dk" data-in="2.0" data-dur="0.01" data-out="4.0">앱 테스트를 <b>끝장냈다</b></div>
+
+  <!-- S1 20 phones pop (2.0-4.0) -->
+  <div class="abs grid" data-in="2.0" data-out="4.0" data-anim="fade">
+    <div class="ph" data-in="2.05" data-anim="pop"><div class="s">📱</div></div>
+    <div class="ph i" data-in="2.11" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph" data-in="2.17" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph i" data-in="2.23" data-anim="pop"><div class="s">📱</div></div>
+    <div class="ph" data-in="2.29" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph i" data-in="2.35" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph" data-in="2.41" data-anim="pop"><div class="s">📱</div></div>
+    <div class="ph i" data-in="2.47" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph" data-in="2.53" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph i" data-in="2.59" data-anim="pop"><div class="s">📱</div></div>
+    <div class="ph" data-in="2.65" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph i" data-in="2.71" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph" data-in="2.77" data-anim="pop"><div class="s">📱</div></div>
+    <div class="ph i" data-in="2.83" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph" data-in="2.89" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph i" data-in="2.95" data-anim="pop"><div class="s">📱</div></div>
+    <div class="ph" data-in="3.01" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph i" data-in="3.07" data-anim="pop"><div class="s">🤖</div></div>
+    <div class="ph" data-in="3.13" data-anim="pop"><div class="s">📱</div></div>
+    <div class="ph i" data-in="3.19" data-anim="pop"><div class="s">🤖</div></div>
+  </div>
+  <div class="abs big" style="top:1240px;font-size:52px;color:var(--mut)" data-in="2.4" data-out="4.0" data-anim="fade">안드로이드 10 · 아이폰 10</div>
+
+  <!-- S2 github (4.0-6.8) -->
+  <div class="abs box gh" data-in="4.0" data-out="6.8" data-anim="up">
+    <div class="repo">pierridotite / <b>mobile-agent-testers</b></div>
+    <div class="d">진짜 사용자처럼 앱을 써 보는 AI 테스터. 클로드 코드 20명, 폰 20대, 동시에.</div>
+    <div class="star">★ <span data-count="5905" data-c0="4.3" data-c1="5.8">0</span></div>
+    <div style="margin-top:30px;display:flex;gap:18px;flex-wrap:wrap">
+      <span class="pill" style="background:var(--y);color:#111" data-in="5.3" data-anim="pop">클로드 코드 플러그인</span>
+      <span class="pill" style="background:#1A1A1A;color:#fff" data-in="5.6" data-anim="pop">MIT 무료</span>
+    </div>
+  </div>
+
+  <!-- S3 personas (6.8-12.4) -->
+  <div class="abs box pc" data-in="6.8" data-out="8.8" data-anim="left">
+    <div class="who">👴 80살 할아버지</div><div class="tag">스웨덴어 · 작은 아이폰 · 글자 최대</div>
+    <div class="phone"><div class="scr"><div style="font-size:96px;font-weight:900;line-height:1.15">메시지<br>보내기<br>설정을<br>확인…</div></div></div>
+  </div>
+  <div class="abs box pc" data-in="8.8" data-out="10.6" data-anim="left">
+    <div class="who">🧕 이집트 약사</div><div class="tag">아랍어 · 오른쪽 → 왼쪽</div>
+    <div class="phone"><div class="scr" style="direction:rtl;text-align:right;font-size:46px;font-weight:800;line-height:1.9">
+      <div>إرسال ملف ←</div><div>إرسال نص ←</div><div>الإعدادات ←</div>
+      <div style="margin-top:40px;font-size:120px;text-align:left;color:var(--r)" data-in="9.6" data-anim="pop">⇠</div></div></div>
+  </div>
+  <div class="abs box pc" data-in="10.6" data-out="12.4" data-anim="left">
+    <div class="who">🏃 급한 대학생</div><div class="tag">설명 건너뛰기 · 다크 모드 · 빠른 탭</div>
+    <div class="phone"><div class="scr" style="background:#15171C;color:#fff">
+      <div style="font-size:40px;font-weight:800;line-height:1.6;opacity:.45">튜토리얼 1/5<br>튜토리얼 2/5</div>
+      <div style="margin-top:80px;font-size:60px;font-weight:900;color:var(--y)" data-in="11.2" data-anim="stamp">건너뛰기 ▶▶</div>
+      <div class="tap" id="tap1" style="left:120px;top:250px"></div></div></div>
+  </div>
+
+  <!-- S4 results (12.4-15.4) -->
+  <div class="abs box res" data-in="12.4" data-out="15.4" data-anim="up">
+    <div class="app">📲 실제 앱 LocalSend <span style="color:var(--mut);font-weight:700">· 깃허브 ★10만</span></div>
+    <div class="k">
+      <div><div class="n"><span data-count="69" data-c0="13.0" data-c1="14.0">0</span>분</div><div class="l">폰 20대 동시에</div></div>
+      <div><div class="n" style="color:var(--r)"><span data-count="103" data-c0="13.6" data-c1="14.8">0</span>건</div><div class="l">보고된 문제</div></div>
+    </div>
+    <div style="margin-top:30px;font-size:36px;color:var(--mut);font-weight:700;text-align:center">겹치는 것 빼면 버그 46개 · 치명적 1개</div>
+  </div>
+
+  <!-- S5 blocker (15.4-18.0) -->
+  <div class="abs" style="left:310px;top:260px;width:460px;height:780px;border-radius:60px;background:#1A1A1A;padding:18px" data-in="15.4" data-out="18.0" data-anim="up">
+    <div style="position:absolute;inset:18px;border-radius:44px;background:#F4F6FF;overflow:hidden;padding:40px 30px">
+      <div style="font-size:64px;font-weight:900;line-height:1.2">Skicka<br>meddelande</div>
+      <div style="margin-top:30px;height:300px;border-radius:24px;background:#fff;border:3px solid #CCD3E6;font-size:44px;padding:24px;color:#8A93A8">Skriv ett meddelande…</div>
+    </div>
+    <div style="position:absolute;left:60px;right:60px;top:820px;height:110px;border-radius:24px;border:6px dashed var(--r);font-size:46px;font-weight:900;color:var(--r);display:flex;align-items:center;justify-content:center" data-in="16.2" data-anim="pop">Bekräfta</div>
+  </div>
+  <div class="abs big" style="top:1210px;font-size:70px;color:var(--r)" data-in="16.6" data-out="18.0" data-anim="stamp">⚠ 확인 버튼이 화면 밖</div>
+
+  <!-- S6 report (18.0-20.0) -->
+  <div class="abs box rp" data-in="18.0" data-out="20.0" data-anim="up">
+    <div class="h">🐞 문자 보내기 창이 화면을 넘침</div>
+    <div style="font-size:34px;color:var(--mut);font-weight:700;margin-top:10px">테스터 sven · iPhone SE · 스웨덴어</div>
+    <div class="shots"><div data-in="18.4" data-anim="pop"><b>1</b></div><div data-in="18.6" data-anim="pop"><b>2</b></div><div data-in="18.8" data-anim="pop"><b>3</b></div></div>
+    <span class="sev" data-in="19.2" data-anim="stamp">치명적 (blocker)</span>
+  </div>
+
+  <!-- S7 cost (20.0-22.2) -->
+  <div class="abs big" style="top:520px;font-size:60px;color:var(--mut)" data-in="20.0" data-out="22.2" data-anim="fade">폰 1대 AI 사용료</div>
+  <div class="abs big" style="top:640px;font-size:220px;letter-spacing:-0.04em" data-in="20.2" data-out="22.2" data-anim="pop">&lt; $1</div>
+  <div class="abs big" style="top:940px;font-size:40px;color:var(--mut);font-weight:700" data-in="20.8" data-out="22.2" data-anim="fade">공개된 실행 기록 기준 · 중앙값 $0.27</div>
+
+  <!-- S8 caveat (22.2-24.4) -->
+  <div class="abs box bl" style="top:520px;border-color:var(--r)" data-in="22.2" data-out="24.4" data-anim="left">
+    <div class="t">⚠ 대신 못 하는 것</div><div class="v">결제·로그인·데이터 테스트는 기존 E2E 테스트로. AI 보고는 틀릴 수도 있어요.</div></div>
+
+  <!-- S9 follow + comment -> DM (24.4-end) -->
+  <div class="abs ig" data-in="24.4" data-anim="up">
+    <div class="top" style="display:flex;align-items:center;gap:20px"><div class="av" style="background:#FFD43B;width:64px;height:64px"></div>ai.jupjup<span data-in="24.6" data-anim="pop" style="margin-left:auto;background:#3B5BFF;color:#fff;border-radius:16px;padding:10px 30px;font-size:34px">팔로우</span></div>
+    <div class="cm"><div class="av" style="background:#F3B6C7"></div><div><span class="n">app.yuna</span>이거 플러터 앱도 돼요?</div></div>
+    <div class="cm"><div class="av" style="background:#B6D7F3"></div><div><span class="n">indie_hoon</span>버그</div></div>
+    <div class="cm"><div class="av" style="background:#C8F3B6"></div><div><span class="n">dev.sora</span>버그</div></div>
+    <div class="cm" data-in="26.2" data-anim="up"><div class="av" style="background:#FFD43B"></div><div><span class="n">나</span>버그</div></div>
+    <div class="inp"><span data-in="24.8" data-out="26.2" data-type="2">버그</span></div>
+  </div>
+  <div class="abs dm" data-in="27.6" data-anim="pop">
+    <div class="h">📩 @ai.jupjup 님이 메시지를 보냈어요</div>
+    ・설치 명령어 한 줄<br>・내 앱에 시키는 문장<br>・돈 덜 드는 설정법
+  </div>
+
+  <!-- captions (generated from narration) -->
+  <div class="abs cap capw" data-in="0.000" data-out="0.765" data-dur="0.06" data-fo="0.04">내 폰에선 멀쩡한데,</div>
+  <div class="abs cap capw" data-in="0.765" data-out="1.984" data-dur="0.06" data-fo="0.04">사용자만 <b>버튼이 안 보인대요</b></div>
+  <div class="abs cap capw" data-in="1.984" data-out="2.862" data-dur="0.06" data-fo="0.04">이제 <b>클로드 20명</b>이</div>
+  <div class="abs cap" data-in="2.862" data-out="3.984" data-dur="0.06" data-fo="0.04">폰 20대로 대신 눌러 봐요</div>
+  <div class="abs cap" data-in="3.984" data-out="5.027" data-dur="0.06" data-fo="0.04">모바일 에이전트 테스터스,</div>
+  <div class="abs cap" data-in="5.027" data-out="6.783" data-dur="0.06" data-fo="0.04">깃허브 별 <b>5천 개</b> 넘은 <b>무료</b> 플러그인이에요</div>
+  <div class="abs cap" data-in="6.783" data-out="7.606" data-dur="0.06" data-fo="0.04"><b>80살 할아버지</b>는</div>
+  <div class="abs cap" data-in="7.606" data-out="8.784" data-dur="0.06" data-fo="0.04">글자를 제일 크게 키워 놓고,</div>
+  <div class="abs cap" data-in="8.784" data-out="9.440" data-dur="0.06" data-fo="0.04"><b>이집트 약사</b>는</div>
+  <div class="abs cap" data-in="9.440" data-out="10.583" data-dur="0.06" data-fo="0.04">화면을 오른쪽부터 읽고,</div>
+  <div class="abs cap" data-in="10.583" data-out="11.242" data-dur="0.06" data-fo="0.04"><b>급한 대학생</b>은</div>
+  <div class="abs cap" data-in="11.242" data-out="12.384" data-dur="0.06" data-fo="0.04">설명 다 건너뛰고 눌러요</div>
+  <div class="abs cap" data-in="12.384" data-out="13.723" data-dur="0.06" data-fo="0.04">별 <b>10만 개</b> 앱을 돌렸더니</div>
+  <div class="abs cap" data-in="13.723" data-out="15.383" data-dur="0.06" data-fo="0.04">69분 만에 <b>문제가 103건</b></div>
+  <div class="abs cap" data-in="15.383" data-out="16.189" data-dur="0.06" data-fo="0.04">할아버지 폰에선</div>
+  <div class="abs cap" data-in="16.189" data-out="17.980" data-dur="0.06" data-fo="0.04"><b>확인 버튼이 화면 밖</b>으로 밀려났어요</div>
+  <div class="abs cap" data-in="17.980" data-out="19.155" data-dur="0.06" data-fo="0.04">버그마다 <b>스크린샷</b>을 찍어서</div>
+  <div class="abs cap" data-in="19.155" data-out="19.984" data-dur="0.06" data-fo="0.04">보고서까지 써 줘요</div>
+  <div class="abs cap" data-in="19.984" data-out="20.656" data-dur="0.06" data-fo="0.04">AI 사용료는</div>
+  <div class="abs cap" data-in="20.656" data-out="22.180" data-dur="0.06" data-fo="0.04">폰 한 대에 <b>1달러도 안</b> 들었고요</div>
+  <div class="abs cap" data-in="22.180" data-out="23.062" data-dur="0.06" data-fo="0.04">다만 결제랑 로그인은</div>
+  <div class="abs cap" data-in="23.062" data-out="24.383" data-dur="0.06" data-fo="0.04"><b>원래 테스트로 따로</b> 확인하세요</div>
+  <div class="abs cap" data-in="24.383" data-out="25.833" data-dur="0.06" data-fo="0.04">팔로우하고 댓글에</div>
+  <div class="abs cap" data-in="25.833" data-out="27.570" data-dur="0.06" data-fo="0.04"><b>버그</b>라고 남겨 주시면</div>
+  <div class="abs cap" data-in="27.570" data-out="29.186" data-dur="0.06" data-fo="0.04">설치 명령어랑 <b>시키는 문장</b></div>
+  <div class="abs cap" data-in="29.186" data-out="31.000" data-dur="0.06" data-fo="0.04">보내 드릴게요</div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const base = window.render;
+  const clamp = x => Math.max(0, Math.min(1, x)), ease = x => 1 - Math.pow(1 - x, 3);
+  const counts = [...document.querySelectorAll('[data-count]')];
+  const tap = document.getElementById('tap1');
+  window.render = t => {
+    base(t);
+    for (const c of counts) { const p = ease(clamp((t - +c.dataset.c0) / (+c.dataset.c1 - +c.dataset.c0))); c.textContent = Math.round(+c.dataset.count * p).toLocaleString('en-US'); }
+    const q = (t - 11.0) % 0.45, on = t > 11.0 && t < 12.4;
+    tap.style.opacity = on ? 1 - q / 0.45 : 0; tap.style.transform = `scale(${0.5 + q * 2})`;
+  };
+  window.render(0);
+});
+</script>
