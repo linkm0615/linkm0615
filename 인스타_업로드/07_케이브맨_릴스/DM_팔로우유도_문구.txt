@@ -1,0 +1,44 @@
+[매니챗 Pro 입력 순서 그대로 · 이 릴스]
+
+■ 키워드 (specific word): 원시인
+
+■ reply to their comments under the post: 켜기
+  답글 1: DM으로 보내 드렸어요! 📩
+  답글 2: 정리본 보내 드렸어요! DM 확인해 주세요 🙌
+  답글 3: DM 확인해 주세요! 팔로우하시면 바로 열려요 😉
+
+■ an opening DM: 켜기
+  [본문]
+댓글 남겨 주셔서 감사해요 🙌
+케이브맨(Caveman) 설치·사용법 정리본 바로 보내 드릴게요.
+
+아래 버튼만 눌러 주세요 👇
+  [버튼] 정리본 받기
+
+■ a DM asking to follow you before they get the link: 켜기
+  [본문]
+정리본은 팔로워분들께만 보내 드리고 있어요 🙏
+@ai.jupjup 팔로우하고 아래 버튼 눌러 주시면 바로 보내 드릴게요!
+
+매일 하나씩, 진짜 쓸만한 무료 AI 툴만 골라 정리해요 🤖
+  [버튼] Following (매니챗 고정)
+
+■ a DM asking for their email: 끄기
+
+■ a DM with a link
+  [본문]
+케이브맨(Caveman) 정리본이에요 👇
+
+・설치 명령어 (한 줄)
+・세기 고르는 법 (caveman · ultracave · megacave)
+・얼마나 짧아지나, 정직한 숫자
+・이럴 땐 끄세요
+
+내일도 쓸만한 AI 툴 들고 올게요 😉
+  [링크 버튼 이름] 정리본 보기
+  [링크 주소] https://app.notion.com/p/44812485e92b8156b40fc2d2d8e067d7
+
+■ a follow up DM if they don't click the link: 켜기
+  [본문]
+정리본 아직 안 열어 보셨죠? 👀
+케이브맨 설치 명령어랑 세기 고르는 법, 아래 버튼에 다 있어요!
