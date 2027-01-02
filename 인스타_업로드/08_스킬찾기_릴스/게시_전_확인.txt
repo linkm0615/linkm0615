@@ -1,0 +1,3 @@
+[예약] vidIQ postId 5d60d033-b58e-4e6c-a054-ac9432adfa5f, 2027-01-03 20:00 KST (11:00 UTC) 인스타 @ai.jupjup 게시 예약 완료.
+[매니챗] 자동화 "스킬찾기" (any post or reel, 키워드 스킬찾기) 라이브. 저장값 대조 완료. 게시 전이라 실제 DM 테스트는 아직.
+[정리본] https://app.notion.com/p/44912485e92b8184a1a4ffe643cb78b9 (정리본 모음 맨 위에 추가)
