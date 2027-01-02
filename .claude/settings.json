@@ -1,7 +1,18 @@
 {
   "permissions": {
     "allow": [
-      "mcp__Notion"
+      "mcp__Notion",
+      "mcp__vidIQ",
+      "Bash",
+      "Read",
+      "Edit",
+      "Write",
+      "Glob",
+      "Grep",
+      "PowerShell",
+      "Read(C:/Users/golds/**)",
+      "Edit(C:/Users/golds/manychat-bot/**)",
+      "Edit(D:/영상공장/**)"
     ]
   }
 }
