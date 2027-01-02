@@ -12,7 +12,17 @@
       "PowerShell",
       "Read(C:/Users/golds/**)",
       "Edit(C:/Users/golds/manychat-bot/**)",
-      "Edit(D:/영상공장/**)"
+      "Edit(D:/영상공장/**)",
+      "mcp__Notion__*",
+      "mcp__Notion__notion-fetch",
+      "mcp__Notion__notion-update-page",
+      "mcp__Notion__notion-create-pages",
+      "mcp__Notion__notion-search",
+      "mcp__vidIQ__*",
+      "mcp__vidIQ__vidiq_social_post_publish",
+      "mcp__vidIQ__vidiq_social_post_draft_create",
+      "mcp__vidIQ__vidiq_video_upload",
+      "mcp__claude-code-remote__*"
     ]
   }
 }
