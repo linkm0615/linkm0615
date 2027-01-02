@@ -2,3 +2,4 @@
 
 [게시 완료] 2027-01-02 vidIQ로 즉시 게시: https://www.instagram.com/reel/DhrCe04BUPC/
 [매니챗] 자동화 "케이브맨_원시인" (next post, 키워드 원시인) 라이브. PC 크롬에서 Claude가 세팅하고 저장값 대조 완료.
+[테스트] 1/2 사장님 댓글 테스트 통과. 자동화는 릴스 DhrCe04BUPC에 직접 지정됨.
