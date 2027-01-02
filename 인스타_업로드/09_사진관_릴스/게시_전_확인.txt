@@ -1,0 +1,3 @@
+[예약] vidIQ postId 2db7b941-e839-48af-b29e-21085bc2dc1b, 2027-01-04 20:00 KST 인스타 @ai.jupjup 게시 예약 완료.
+[매니챗] 아직 안 됨. PC 크롬이 꺼져 있어 Claude in Chrome 연결 실패 (1/2). 크롬이 켜지면 "사진관" 자동화(any post, 키워드 사진관)를 만든다. task.md는 PC에 준비됨.
+[정리본] https://app.notion.com/p/44912485e92b81c3bc73c6993c2cbae8
